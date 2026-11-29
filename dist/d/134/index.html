@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Day 134｜Claude Code 有個設定叫 cleanupPeriodDays</title>
+<meta name="description" content="Claude Code 有個設定叫 cleanupPeriodDays">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Day 134｜Claude Code 有個設定叫 cleanupPeriodDays">
+<meta property="og:description" content="Claude Code 有個設定叫 cleanupPeriodDays">
+<meta property="og:image" content="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/D134/01-cover.png">
+<link rel="stylesheet" href="../../style.css">
+<script>if(location.hostname==='yrrah-5i5.pages.dev'){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.dataset.cfBeacon='{"token":"94e5999fd12342548a22a3ab26a9bfd4"}';document.head.appendChild(s)}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<nav class="nav"><div class="in"><a class="brand" href="../../" aria-label="Claude Code Everyday 首頁"><picture><source media="(prefers-color-scheme:dark)" srcset="../../logo-dark.png"><img src="../../logo-light.png" alt="Claude Code Everyday" width="280" height="26"></picture></a><div class="links"><a href="../../" aria-current="page">Tips</a><a href="../../skill/">Skill</a><a href="https://www.threads.com/@yrrah9_" rel="noopener" target="_blank">Threads <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div></nav>
+<header class="top slim"><a class="back" href="../../" onclick="try{var r=new window.URL(document.referrer);if(r.origin===location.origin&&r.pathname==='/'){history.back();return false}}catch(e){}">← 全部貼文</a></header>
+<main id="main"><article class="post">
+  <div class="head">
+    <h1><span class="day">Day 134</span>Claude Code 有個設定叫 cleanupPeriodDays</h1>
+    <time>2026-11-29</time>
+    <div class="text">它決定舊對話留幾天 預設 30 天沒用到就刪掉 不會通知你
+改成 365 舊對話就留一年 想接回哪段都還在</div>
+  </div>
+  <div class="car" data-n="5" tabindex="0" aria-roledescription="carousel" aria-label="Day 134 圖卡">
+  <div class="track"><img src="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/D134/01-cover.png" alt="Day 134 第 1 張" ><img src="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/D134/02-list.png" alt="Day 134 第 2 張" loading="lazy"><img src="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/D134/03-steps.png" alt="Day 134 第 3 張" loading="lazy"><img src="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/D134/04-doc.png" alt="Day 134 第 4 張" loading="lazy"><img src="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/D134/05-terminal.png" alt="Day 134 第 5 張" loading="lazy"></div>
+  <button type="button" class="nav prev" aria-label="上一張" hidden>‹</button>
+  <button type="button" class="nav next" aria-label="下一張">›</button>
+  <div class="bar"><span class="count">1 / 5</span></div>
+</div>
+<script>
+(function(){var c=document.currentScript.previousElementSibling,t=c.querySelector('.track'),pv=c.querySelector('.prev'),nx=c.querySelector('.next'),ct=c.querySelector('.count'),n=+c.dataset.n;
+var want=null;
+function cur(){return Math.round(t.scrollLeft/t.clientWidth)}
+function base(){return want===null?cur():want}
+function go(i){i=Math.max(0,Math.min(n-1,i));want=i;t.scrollTo({left:i*t.clientWidth,behavior:'smooth'})}
+t.addEventListener('scroll',function(){var i=cur();if(want!==null&&i===want)want=null;ct.textContent=(i+1)+' / '+n;pv.hidden=i===0;nx.hidden=i===n-1},{passive:true});
+['touchstart','wheel','pointerdown'].forEach(function(ev){t.addEventListener(ev,function(){want=null},{passive:true})});
+pv.onclick=function(){go(base()-1)};nx.onclick=function(){go(base()+1)};
+c.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){go(base()-1);e.preventDefault()}if(e.key==='ArrowRight'){go(base()+1);e.preventDefault()}});
+})();
+</script>
+  <div class="act">
+    <pre class="cta">設定檔位置:
+~/.claude/settings.json
+
+在最外層的大括號裡加這一行(前面已經有別的設定 就在上一行結尾補一個逗號):
+&quot;cleanupPeriodDays&quot;: 365
+
+幫對話取名 之後用名字接回:
+/rename 名字
+/resume 名字</pre>
+    
+    <p class="src"><a href="https://www.threads.com/@yrrah9_" rel="noopener">到 Threads 追蹤 @yrrah9_</a></p>
+  </div>
+  <section class="explain"><div class="ex"><h2>這是什麼</h2><p><code>cleanupPeriodDays</code> 是 Claude Code 的一個設定。<br>它決定對話紀錄留幾天。<br>預設值是 30。<br>超過這個天數沒用到的對話，Claude Code 會刪掉。<br>刪的時候不顯示任何訊息。<br>刪掉的對話不會出現在 <code>/resume</code> 的清單裡。</p></div><div class="ex"><h2>怎麼改</h2><ol><li>打開你的設定檔 <code>~/.claude/settings.json</code>。</li><li>在最外層的大括號裡加一行 <code>&quot;cleanupPeriodDays&quot;: 365</code>。</li><li>檔案裡已經有別的設定時，在上一行結尾加一個逗號。</li><li>存檔。</li></ol><ul><li>天數最少是 1。</li><li>填 0 會驗證失敗。</li><li>要留很久，就填大數字，例如 <code>3650</code>。</li></ul></div><div class="ex"><h2>用名字找回對話</h2><ol><li>在對話裡輸入 <code>/rename 十二月報價</code>，幫這段對話取名字。</li><li>之後輸入 <code>/resume 十二月報價</code>，直接接回這段對話。</li><li>忘了名字時，只輸入 <code>/resume</code>，打開清單。</li><li>在清單裡打字，就能搜尋。</li><li>在清單裡按 <code>Space</code>，先看內容。</li></ol><ul><li>兩段對話用同一個名字時，<code>/resume</code> 加名字會報錯。這時改從清單挑。</li></ul></div><div class="ex"><h2>什麼時候刪、哪些不刪</h2><ul><li>Claude Code 打開後，在背景執行刪除。</li><li>在 Claude Desktop 或 Cowork 開始的對話，預設不照這個天數刪。</li></ul></div><div class="ex"><h2>實測</h2><p>我們在一個空資料夾做了三步：</p><ol><li>開一段新對話，叫 Claude 記住三件事：總金額 4127 元、付款分兩期、週五前寄出。</li><li>用 <code>/rename 十二月報價</code> 幫這段對話取名字。</li><li>另開一次 Claude Code，用名字接回，問剛剛那三件事。</li></ol><p>Claude 回答了全部三件事。</p></div><div class="ex"><h2>出處</h2><ul><li>https://code.claude.com/docs/en/settings-reference</li><li>https://code.claude.com/docs/en/sessions</li><li>https://code.claude.com/docs/en/commands</li></ul></div></section>
+  <nav class="pn"><a href="../133/">← Day 133</a></nav>
+</article></main>
+<footer class="foot"><div class="in"><span class="r"><a href="https://www.threads.com/@yrrah9_" rel="noopener" target="_blank">Threads @yrrah9_ <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><span>網站更新於 2026-11-29</span></span></div></footer>
+<button type="button" class="totop" id="totop" aria-label="回到最上面"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(function(){var b=document.getElementById('totop');function f(){b.classList.toggle('show',window.scrollY>500)}addEventListener('scroll',f,{passive:true});f();b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})}})();</script>
+</body>
+</html>
