@@ -17,6 +17,8 @@ const PROFILE_URL = 'https://www.threads.com/@yrrah9_';
 // 量測代碼（Cloudflare Web Analytics 的公開網站代碼，非機密）：環境變數優先，其次 site.config.json
 const CONFIG = fs.existsSync(path.join(here, 'site.config.json')) ? JSON.parse(fs.readFileSync(path.join(here, 'site.config.json'), 'utf8')) : {};
 const BEACON = process.env.CF_BEACON_TOKEN || CONFIG.beaconToken || '';
+// 節日外觀日期表（tools/seasons.mjs 產生）：[起, 迄, 節日]，看的人的本地日期落在哪段就套哪個；聖誕的 CSS 在 style.css，其他在 seasons/<id>.css
+const SEASONS = fs.readFileSync(path.join(here, 'src', 'seasons', 'seasons.json'), 'utf8').trim();
 
 const readJsonl = (f) => fs.existsSync(f)
   ? fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [];
@@ -102,7 +104,7 @@ const page = ({ title, desc, body, depth, active = 'posts', img = '' }) => `<!do
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>(function(){var d=new Date(),m=d.getMonth()+1,t=d.getDate(),q=location.search;if(/season=xmas/.test(q)||(m===12&&t>=9&&t<=26&&!/season=off/.test(q)))document.documentElement.dataset.season='xmas'})()</script>
+<script>(function(){var T=${SEASONS},d=new Date(),k=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),q=/[?&]season=([a-z-]+)/.exec(location.search),s='';if(q)s=q[1]==='off'?'':q[1];else for(var i=0;i<T.length;i++)if(k>=T[i][0]&&k<=T[i][1]){s=T[i][2];break}if(s)document.documentElement.dataset.season=s})()</script>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta property="og:type" content="website">
@@ -110,6 +112,7 @@ const page = ({ title, desc, body, depth, active = 'posts', img = '' }) => `<!do
 <meta property="og:description" content="${esc(desc)}">${img ? `
 <meta property="og:image" content="${esc(img)}">` : ''}
 <link rel="stylesheet" href="${depth}style.css">
+<script>(function(){var s=document.documentElement.dataset.season;if(s&&s!=="xmas"&&/^[a-z-]+$/.test(s))document.write('<link rel="stylesheet" href="${depth}seasons/'+s+'.css">')})()</script>
 ${beacon}
 </head>
 <body>
@@ -245,6 +248,8 @@ fs.mkdirSync(OUT, { recursive: true });
 fs.writeFileSync(path.join(OUT, 'index.html'), index);
 fs.copyFileSync(path.join(here, 'src', 'style.css'), path.join(OUT, 'style.css'));
 for (const f of ['logo-light.png', 'logo-dark.png']) fs.copyFileSync(path.join(here, 'src', f), path.join(OUT, f));
+fs.mkdirSync(path.join(OUT, 'seasons'), { recursive: true });
+for (const f of fs.readdirSync(path.join(here, 'src', 'seasons'))) if (f.endsWith('.css')) fs.copyFileSync(path.join(here, 'src', 'seasons', f), path.join(OUT, 'seasons', f));
 
 const skillsByDay = {}; // 貼文天數 → 該篇提到的 skill（由 Skill 區塊填入）
 const relByDay = {}; // 貼文天數 → 「相關 Skill／套件」區塊 HTML（由 Skill 區塊填入）

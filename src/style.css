@@ -290,7 +290,7 @@ a.tg::after{content:"";position:absolute;inset:-6px 0}
 @media (max-width:760px){.crow .in:not(:empty)::after{content:" 安裝"}}
 
 /* ---- 聖誕季（2026-12-09 使用者裁決：跟 Threads 圖卡同款）----
-   head 裡的小程式照「看的人的日期」在 12/9～12/26 幫 <html> 加 data-season="xmas"；其他日子這段完全不作用
+   head 裡的小程式照「看的人的日期」查 src/seasons/seasons.json 日期表，落在聖誕那段就幫 <html> 加 data-season="xmas"；其他日子這段完全不作用（其他節日的外觀在 src/seasons/<id>.css，由 tools/seasons.mjs 產生）
    只改外觀：配色換紅綠、導覽列下掛燈串、背景飄雪、頁尾雪中小鎮。裝飾一律 pointer-events:none，減少動態時雪不動、燈不閃 */
 html[data-season=xmas]{--bg:#f6f1e6;--card:#fbf8f0;--accent:#b3261e;--line:#e2d6c0;--on-acc:#fff}
 @media (prefers-color-scheme:dark){html[data-season=xmas]{--bg:#0e1834;--fg:#f3eee2;--mute:#aeb8d2;--accent:#ff8a7a;--line:#24335e;--card:#17234a;--code:#0a1229;--on-acc:#0e1834}}
