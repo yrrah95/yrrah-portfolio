@@ -102,7 +102,7 @@ const page = ({ title, desc, body, depth, active = 'posts', img = '' }) => `<!do
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>(function(){var d=new Date(),m=d.getMonth()+1,t=d.getDate(),q=location.search;if(/season=xmas/.test(q)||(m===12&&t>=9&&t<=25&&!/season=off/.test(q)))document.documentElement.dataset.season='xmas'})()</script>
+<script>(function(){var d=new Date(),m=d.getMonth()+1,t=d.getDate(),q=location.search;if(/season=xmas/.test(q)||(m===12&&t>=9&&t<=26&&!/season=off/.test(q)))document.documentElement.dataset.season='xmas'})()</script>
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(desc)}">
 <meta property="og:type" content="website">
