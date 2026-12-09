@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>(function(){var d=new Date(),m=d.getMonth()+1,t=d.getDate(),q=location.search;if(/season=xmas/.test(q)||(m===12&&t>=9&&t<=25&&!/season=off/.test(q)))document.documentElement.dataset.season='xmas'})()</script>
+<script>(function(){var T=[["2026-12-09","2026-12-26","xmas"],["2026-12-27","2027-01-03","new-year"],["2027-01-30","2027-02-12","cny"],["2027-02-13","2027-02-15","valentine"],["2027-02-18","2027-02-21","lantern"],["2027-03-31","2027-04-04","children"],["2027-05-06","2027-05-09","mother"],["2027-06-05","2027-06-10","dragon"],["2027-08-05","2027-08-09","qixi"],["2027-09-10","2027-09-16","moon"],["2027-10-27","2027-11-01","halloween"],["2027-12-09","2027-12-26","xmas"],["2027-12-27","2028-01-02","new-year"]],d=new Date(),k=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),q=/[?&]season=([a-z-]+)/.exec(location.search),s='';if(q)s=q[1]==='off'?'':q[1];else for(var i=0;i<T.length;i++)if(k>=T[i][0]&&k<=T[i][1]){s=T[i][2];break}if(s)document.documentElement.dataset.season=s})()</script>
 <title>Day 102｜GitHub 10 萬星的 repo 有個 skill 叫 design-taste-frontend</title>
 <meta name="description" content="GitHub 10 萬星的 repo 有個 skill 叫 design-taste-frontend">
 <meta property="og:type" content="website">
@@ -11,6 +11,7 @@
 <meta property="og:description" content="GitHub 10 萬星的 repo 有個 skill 叫 design-taste-frontend">
 <meta property="og:image" content="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/D102/01-cover.png">
 <link rel="stylesheet" href="../../style.css">
+<script>(function(){var s=document.documentElement.dataset.season;if(s&&s!=="xmas"&&/^[a-z-]+$/.test(s))document.write('<link rel="stylesheet" href="../../seasons/'+s+'.css">')})()</script>
 <script>if(location.hostname==='yrrah-5i5.pages.dev'){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.dataset.cfBeacon='{"token":"94e5999fd12342548a22a3ab26a9bfd4"}';document.head.appendChild(s)}</script>
 </head>
 <body>
@@ -44,7 +45,7 @@ c.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){go(base()-1);e.
 </script>
   <div class="act">
     <div class="inst"><p class="insl">安裝方法:</p><div class="cmd"><code class="mono ml">npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend</code><button type="button" data-copy>複製</button></div></div>
-    <section class="rs"><h2>相關 Skill</h2><ul class="rel"><li><a href="../../skill/x-leonxlnx-taste-skill/design-taste-frontend/"><span class="day mono">/design-taste-frontend</span>tasteskill v2，反 AI 劣質感（anti-slop）的前端 skill。為網站做美術指導，源自對 247 個精選獎項網站的研究。從資料庫提供研究過的方向，包含構想、構圖、字型、色盤、照片與區塊藍圖。</a></li></ul></section>
+    <section class="rs"><h2>相關 Skill</h2><ul class="rel"><li><a href="../../skill/x-leonxlnx-taste-skill/design-taste-frontend/"><span class="day mono">/design-taste-frontend</span>tasteskill 2.5.1, the anti-slop frontend skill. Builds professional company websites at the level of figma.com and x.ai: plain copy in a voice of its own, one system, one section per screen, equal edges, real photographs and real product UI (licensed stand-in photographs when the client has none; a…</a></li></ul></section>
     <p class="src"><a href="https://www.threads.com/@yrrah9_/post/De9FJnHiWpo" rel="noopener">在 Threads 看原文</a></p>
   </div>
   <section class="explain"><div class="ex"><h2>這是什麼</h2><p><code>design-taste-frontend</code> 是一個 skill。<br>它出自 <code>Leonxlnx/taste-skill</code>，GitHub 10 萬星。<br>貼文說：它的 SKILL.md 規定 Claude 做網頁不准用漸層。<br>SKILL.md 也規定不准加小標籤。<br>設計點子要從客戶自己才有的東西長出來。</p></div><div class="ex"><h2>怎麼用</h2><ol><li>輸入 <code>npx skills add https://github.com/Leonxlnx/taste-skill --skill design-taste-frontend</code>。</li></ol><p>SKILL.md 規定 Claude 動手前先做這些事：</p><ul><li>先列清單：客戶獨有的 8 到 12 樣東西。</li><li>再寫論點：每個區塊要有論點，沒有就刪。</li><li>抽風格：腳本發 3 個，你挑 1 個。</li><li>找點子：填空「客戶的＿＿變成＿＿」。</li><li>對手測試：換成對手還成立，就重想。</li></ul></div><div class="ex"><h2>寫死的禁令</h2><ul><li>漸層：底色、按鈕、文字都不准。</li><li>小標籤：標題上方的小字、膠囊徽章。</li><li>編號：不准 01 02 03 這種編號。</li><li>細線：不准分隔細線和細框。</li><li>圖示卡片：不准一排長一樣的卡片。</li></ul></div><div class="ex"><h2>做完怎麼驗</h2><ul><li>量：用真瀏覽器，3 種寬度各量。</li><li>FAIL：全部修掉，不跟量尺爭。</li><li>看截圖：逐張看，最多改三輪。</li><li>只信圖：圖上看得到的問題就是真的。</li><li>報告：沒跑過的檢查，不准說跑過。</li></ul></div></section>

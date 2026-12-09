@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>(function(){var d=new Date(),m=d.getMonth()+1,t=d.getDate(),q=location.search;if(/season=xmas/.test(q)||(m===12&&t>=9&&t<=25&&!/season=off/.test(q)))document.documentElement.dataset.season='xmas'})()</script>
+<script>(function(){var T=[["2026-12-09","2026-12-26","xmas"],["2026-12-27","2027-01-03","new-year"],["2027-01-30","2027-02-12","cny"],["2027-02-13","2027-02-15","valentine"],["2027-02-18","2027-02-21","lantern"],["2027-03-31","2027-04-04","children"],["2027-05-06","2027-05-09","mother"],["2027-06-05","2027-06-10","dragon"],["2027-08-05","2027-08-09","qixi"],["2027-09-10","2027-09-16","moon"],["2027-10-27","2027-11-01","halloween"],["2027-12-09","2027-12-26","xmas"],["2027-12-27","2028-01-02","new-year"]],d=new Date(),k=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),q=/[?&]season=([a-z-]+)/.exec(location.search),s='';if(q)s=q[1]==='off'?'':q[1];else for(var i=0;i<T.length;i++)if(k>=T[i][0]&&k<=T[i][1]){s=T[i][2];break}if(s)document.documentElement.dataset.season=s})()</script>
 <title>/find-animation-opportunities｜Skill｜Claude Code Everyday</title>
 <meta name="description" content="掃一遍畫面，找出「該動卻沒動」的地方，給一張清單。只看不改。立場是動畫寧少勿多，所以也會明講哪幾處故意不建議加。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="/find-animation-opportunities｜Skill｜Claude Code Everyday">
 <meta property="og:description" content="掃一遍畫面，找出「該動卻沒動」的地方，給一張清單。只看不改。立場是動畫寧少勿多，所以也會明講哪幾處故意不建議加。">
 <link rel="stylesheet" href="../../../style.css">
+<script>(function(){var s=document.documentElement.dataset.season;if(s&&s!=="xmas"&&/^[a-z-]+$/.test(s))document.write('<link rel="stylesheet" href="../../../seasons/'+s+'.css">')})()</script>
 <script>if(location.hostname==='yrrah-5i5.pages.dev'){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.dataset.cfBeacon='{"token":"94e5999fd12342548a22a3ab26a9bfd4"}';document.head.appendChild(s)}</script>
 </head>
 <body>
@@ -20,7 +21,7 @@
 <h1><code>/find-animation-opportunities</code></h1>
 <div class="tags"><span class="tg">動畫與介面手感</span><a class="tg" href="../../emil/">emil/skills</a><span class="ska">AI翻譯</span></div>
 <p class="lede">掃一遍畫面，找出「該動卻沒動」的地方，給一張清單。只看不改。立場是動畫寧少勿多，所以也會明講哪幾處故意不建議加。</p>
-<dl class="facts"><div><dt>安裝次數</dt><dd class="hot">22.6 萬</dd></div><div><dt>專案星數</dt><dd>5.3 萬 <small>★</small></dd></div><div><dt>授權</dt><dd>MIT</dd></div><div><dt>專案更新</dt><dd>2026-11-02</dd></div></dl>
+<dl class="facts"><div><dt>安裝次數</dt><dd class="hot">31.4 萬</dd></div><div><dt>專案星數</dt><dd>6.4 萬 <small>★</small></dd></div><div><dt>授權</dt><dd>MIT</dd></div><div><dt>專案更新</dt><dd>2026-12-08</dd></div></dl>
 <section><h2>什麼時候用</h2><p class="when">想知道這個網站哪裡可以加動畫。只找沒有的；已經有但做壞的歸 /improve-animations。</p></section>
 <section><h2>怎麼裝</h2><div class="cmd"><code class="mono">npx skills add https://github.com/emilkowalski/skills --skill find-animation-opportunities</code><button type="button" data-copy>複製</button></div><p class="warn">安裝前請先看過原文內容。中文說明是 AI 翻譯，不保證安全。</p></section>
 <section><h2>原文</h2><p class="orig" lang="en">Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks &quot;what could be animated here?&quot; or wants to &quot;make this feel more alive&quot;. For fixing existing animations, use improve-animations or review-animations instead.</p></section>

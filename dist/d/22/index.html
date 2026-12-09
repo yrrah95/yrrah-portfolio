@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>(function(){var d=new Date(),m=d.getMonth()+1,t=d.getDate(),q=location.search;if(/season=xmas/.test(q)||(m===12&&t>=9&&t<=25&&!/season=off/.test(q)))document.documentElement.dataset.season='xmas'})()</script>
+<script>(function(){var T=[["2026-12-09","2026-12-26","xmas"],["2026-12-27","2027-01-03","new-year"],["2027-01-30","2027-02-12","cny"],["2027-02-13","2027-02-15","valentine"],["2027-02-18","2027-02-21","lantern"],["2027-03-31","2027-04-04","children"],["2027-05-06","2027-05-09","mother"],["2027-06-05","2027-06-10","dragon"],["2027-08-05","2027-08-09","qixi"],["2027-09-10","2027-09-16","moon"],["2027-10-27","2027-11-01","halloween"],["2027-12-09","2027-12-26","xmas"],["2027-12-27","2028-01-02","new-year"]],d=new Date(),k=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),q=/[?&]season=([a-z-]+)/.exec(location.search),s='';if(q)s=q[1]==='off'?'':q[1];else for(var i=0;i<T.length;i++)if(k>=T[i][0]&&k<=T[i][1]){s=T[i][2];break}if(s)document.documentElement.dataset.season=s})()</script>
 <title>Day 22｜25 個 skill,一行指令全部裝完</title>
 <meta name="description" content="25 個 skill,一行指令全部裝完">
 <meta property="og:type" content="website">
@@ -11,6 +11,7 @@
 <meta property="og:description" content="25 個 skill,一行指令全部裝完">
 <meta property="og:image" content="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/site-cover/D22.png">
 <link rel="stylesheet" href="../../style.css">
+<script>(function(){var s=document.documentElement.dataset.season;if(s&&s!=="xmas"&&/^[a-z-]+$/.test(s))document.write('<link rel="stylesheet" href="../../seasons/'+s+'.css">')})()</script>
 <script>if(location.hostname==='yrrah-5i5.pages.dev'){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.dataset.cfBeacon='{"token":"94e5999fd12342548a22a3ab26a9bfd4"}';document.head.appendChild(s)}</script>
 </head>
 <body>

@@ -3,13 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<script>(function(){var d=new Date(),m=d.getMonth()+1,t=d.getDate(),q=location.search;if(/season=xmas/.test(q)||(m===12&&t>=9&&t<=25&&!/season=off/.test(q)))document.documentElement.dataset.season='xmas'})()</script>
+<script>(function(){var T=[["2026-12-09","2026-12-26","xmas"],["2026-12-27","2027-01-03","new-year"],["2027-01-30","2027-02-12","cny"],["2027-02-13","2027-02-15","valentine"],["2027-02-18","2027-02-21","lantern"],["2027-03-31","2027-04-04","children"],["2027-05-06","2027-05-09","mother"],["2027-06-05","2027-06-10","dragon"],["2027-08-05","2027-08-09","qixi"],["2027-09-10","2027-09-16","moon"],["2027-10-27","2027-11-01","halloween"],["2027-12-09","2027-12-26","xmas"],["2027-12-27","2028-01-02","new-year"]],d=new Date(),k=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),q=/[?&]season=([a-z-]+)/.exec(location.search),s='';if(q)s=q[1]==='off'?'':q[1];else for(var i=0;i<T.length;i++)if(k>=T[i][0]&&k<=T[i][1]){s=T[i][2];break}if(s)document.documentElement.dataset.season=s})()</script>
 <title>/project-artifact｜Skill｜Claude Code Everyday</title>
 <meta name="description" content="產生並發布專案狀態 artifact：針對一次更新講不完的大型專案，做成分頁式狀態頁，含概覽與成功標準、工作流順序與下一步，必要時加背景、計畫、風險與決策等分頁。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="/project-artifact｜Skill｜Claude Code Everyday">
 <meta property="og:description" content="產生並發布專案狀態 artifact：針對一次更新講不完的大型專案，做成分頁式狀態頁，含概覽與成功標準、工作流順序與下一步，必要時加背景、計畫、風險與決策等分頁。">
 <link rel="stylesheet" href="../../../style.css">
+<script>(function(){var s=document.documentElement.dataset.season;if(s&&s!=="xmas"&&/^[a-z-]+$/.test(s))document.write('<link rel="stylesheet" href="../../../seasons/'+s+'.css">')})()</script>
 <script>if(location.hostname==='yrrah-5i5.pages.dev'){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.dataset.cfBeacon='{"token":"94e5999fd12342548a22a3ab26a9bfd4"}';document.head.appendChild(s)}</script>
 </head>
 <body>
@@ -20,7 +21,7 @@
 <h1><code>/project-artifact</code></h1>
 <div class="tags"><span class="tg">寫東西給人看</span><a class="tg" href="../../x-anthropics-claude-plugins-official/">claude-plugins-official</a><span class="ska">AI翻譯</span></div>
 <p class="lede">產生並發布專案狀態 artifact：針對一次更新講不完的大型專案，做成分頁式狀態頁，含概覽與成功標準、工作流順序與下一步，必要時加背景、計畫、風險與決策等分頁。</p>
-<dl class="facts"><div><dt>安裝次數</dt><dd class="hot">2700</dd></div><div><dt>專案星數</dt><dd>4.6 萬 <small>★</small></dd></div><div><dt>授權</dt><dd>Apache-2.0</dd></div><div><dt>專案更新</dt><dd>2026-11-02</dd></div></dl>
+<dl class="facts"><div><dt>安裝次數</dt><dd class="hot">4000</dd></div><div><dt>專案星數</dt><dd>4.9 萬 <small>★</small></dd></div><div><dt>授權</dt><dd>Apache-2.0</dd></div><div><dt>專案更新</dt><dd>2026-12-08</dd></div></dl>
 <section><h2>怎麼裝</h2><div class="cmd"><code class="mono">npx skills add https://github.com/anthropics/claude-plugins-official --skill project-artifact</code><button type="button" data-copy>複製</button></div><p class="warn">安裝前請先看過原文內容。中文說明是 AI 翻譯，不保證安全。</p></section>
 <section><h2>原文</h2><p class="orig" lang="en">Generate and publish a project status artifact — an opinionated, tabbed status page for a project too big for one update (overview &amp; success criteria, the workstream sequence, next steps, plus background, plan, risks &amp; open questions, and decisions/FAQ when they earn a tab) — published with the built-in Artifact tool to a default-private claude.ai page the user can share with teammates. Use when a piece of work spans several workstreams and you want a shareable overview kept current. Each artifact is backed by a small per-project config in the plugin data dir, so refreshing it re-gathers live state, redeploys the same URL, and reports only the delta. For software projects whose workstreams are PRs, also read swe.md (the X.Y PR-numbering convention; pulling PR state with gh/git; a per-PR detail block). Needs the built-in Artifact tool (claude.ai login). Not for single-PR changes or public docs.</p></section>
 <div class="go"><a href="https://github.com/anthropics/claude-plugins-official/blob/main/plugins/project-artifact/skills/project-artifact/SKILL.md" target="_blank" rel="noopener">到 GitHub 看原文 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div>
