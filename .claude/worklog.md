@@ -1,5 +1,15 @@
 # worklog（新的在上面）
 
+## 2026-12-09 Skill 頁星數、安裝次數每天自動更新
+
+起因：Skill 頁寫「星數與更新日抓取於 2026-11-02」，使用者要每天更新、設排程；同意用本機 gh 已登入帳號的通行碼。
+
+- 新增 `tools/daily-refresh.mjs`：跑 fetch-packs（帶 gh auth token 當 GITHUB_TOKEN，只放子程式環境變數）與 fetch-installs；任何專案抓失敗、筆數變少、結束代碼非 0 就把原檔換回去（原本的抓取程式抓失敗會直接少一筆）
+- 只改本機 data/packs.json、data/installs.json，不 commit 不推送；18:30 tips 發文前 site-publish.mjs 會 build 並 git add -A 推上去，所以不新增對外動作
+- 紀錄寫 %LOCALAPPDATA%yrrah-ccefresh.log，不放專案裡（site-publish 的 git add -A 會把它推上公開站的 repo）
+- Windows 排程 YrrahSkillRefresh：每天 17:30，conhost --headless 跑 node（不跳視窗），錯過時間開機後補跑，上限 45 分鐘。S4U（不登入也跑）註冊被拒（要系統管理員），改用 Interactive：要使用者登入中（鎖定畫面也可以）才會跑
+- 沒有發文的日子（排程略過）資料只更新在本機，等下一次發文才上線
+
 ## 2026-12-09 聖誕季外觀（跟 Threads 圖卡同款）
 
 起因：使用者要網站跟 xmas-night 圖卡同一個聖誕氛圍，12-09 說「趕快處理上線了」。
