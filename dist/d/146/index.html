@@ -45,12 +45,12 @@ c.addEventListener('keydown',function(e){if(e.key==='ArrowLeft'){go(base()-1);e.
   <div class="act">
     
     
-    <p class="src"><a href="https://www.threads.com/@yrrah9_" rel="noopener">到 Threads 追蹤 @yrrah9_</a></p>
+    <p class="src"><a href="https://www.threads.com/@yrrah9_/post/DgzhcmqCdsH" rel="noopener">在 Threads 看原文</a></p>
   </div>
   <section class="explain"><div class="ex"><h2>這是什麼</h2><p>optimistic UI 是網頁設計的名詞。<br>使用者按下按鈕後，畫面先照成功的結果顯示。<br>系統在背景把資料送給伺服器。<br>伺服器回報失敗時，畫面改回原來的樣子。<br>例子：Instagram 的工程部落格寫過私訊功能。<br>文章稱這種做法為 optimistic state。</p></div><div class="ex"><h2>用在網頁</h2><ul><li>用法：按讚、收藏這種很少失敗的小動作，按下去就先變色。</li><li>沒有它：按下去後顯示轉圈圖示，等伺服器回應才變紅。</li><li>有它：按下去馬上變紅，背景再送出資料。</li><li>做法：React 有內建的 <code>useOptimistic</code>。動作沒有成功時，畫面回到原本的狀態。</li></ul></div><div class="ex"><h2>用在 App</h2><ul><li>用法：送出的訊息先放進對話裡，標上「傳送中」。</li><li>訊息沒送出時，標上警示，讓使用者重送。</li><li>做法：Stream Chat 的訊息先顯示 <code>sending</code> 狀態。</li><li>訊息沒送出時，顯示 <code>failed</code> 狀態。</li></ul></div><div class="ex"><h2>出處</h2><ul><li>Instagram 私訊：https://instagram-engineering.com/making-direct-messages-reliable-and-fast-a152bdfd697f</li><li>React <code>useOptimistic</code>：https://react.dev/reference/react/useOptimistic</li><li>Stream Chat 訊息狀態：https://getstream.io/chat/docs/sdk/react/state/writing-messages/message-operations/</li></ul></div></section>
-  <nav class="pn"><a href="../145/">← Day 145</a></nav>
+  <nav class="pn"><a href="../145/">← Day 145</a><a href="../147/">Day 147 →</a></nav>
 </article></main>
-<footer class="foot"><div class="in"><span class="r"><a href="https://www.threads.com/@yrrah9_" rel="noopener" target="_blank">Threads @yrrah9_ <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><span>網站更新於 2026-12-11</span></span></div></footer>
+<footer class="foot"><div class="in"><span class="r"><a href="https://www.threads.com/@yrrah9_" rel="noopener" target="_blank">Threads @yrrah9_ <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><span>網站更新於 2026-12-12</span></span></div></footer>
 <button type="button" class="totop" id="totop" aria-label="回到最上面"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
 <script>(function(){var b=document.getElementById('totop');function f(){b.classList.toggle('show',window.scrollY>500)}addEventListener('scroll',f,{passive:true});f();b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})}})();</script>
 </body>
