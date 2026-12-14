@@ -13,6 +13,8 @@ const CARDS = arg('cards', process.env.YRRAH_CARDS || 'C:/Github/mine/Thread/yrr
 const OUT = path.resolve(here, arg('out', 'dist'));
 const COVER_BASE = "https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/site-cover/";
 const RAW = 'https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/';
+// 影片貼文（2026-12-14 起）：影片檔跟圖卡放同一個圖床，改由 jsDelivr 送（它會標成 video/mp4、支援分段讀取，手機才播得動）
+const VIDEO_BASE = 'https://cdn.jsdelivr.net/gh/yrrah95/threads-cards@main/tips/';
 const PROFILE_URL = 'https://www.threads.com/@yrrah9_';
 // 量測代碼（Cloudflare Web Analytics 的公開網站代碼，非機密）：環境變數優先，其次 site.config.json
 const CONFIG = fs.existsSync(path.join(here, 'site.config.json')) ? JSON.parse(fs.readFileSync(path.join(here, 'site.config.json'), 'utf8')) : {};
@@ -52,15 +54,17 @@ const posts = rows.map((r) => {
     cta: r.cta_reply && r.cta_reply.text ? r.cta_reply.text : '',
     permalink: r.permalink || '',
     images: imagesFor(day, r),
+    video: (r.features && r.features.has_video) ? VIDEO_BASE + 'D' + day + '/video.mp4' : null,
     // 純文字舊文沒有原圖，站內用另做的封面當縮圖（只用在首頁，不放進貼文頁）
-    cover: (r.features && r.features.image_count) ? null : COVER_BASE + "D" + day + ".png",
+    cover: (r.features && (r.features.image_count || r.features.has_video)) ? null : COVER_BASE + "D" + day + ".png",
   };
 }).filter(Boolean).sort((a, b) => b.day - a.day);
 
 // 圖片：預設 D<N> 資料夾依檔名排序；例外靠 image-overrides.json
 function imagesFor(day, r) {
+  const isVideo = !!(r.features && r.features.has_video);
   const want = (r.features && r.features.image_count) || 0;
-  if (!want) return [];
+  if (!want && !isVideo) return [];
   const ov = overrides[String(day)];
   let files;
   if (Array.isArray(ov)) files = ov;
@@ -70,6 +74,8 @@ function imagesFor(day, r) {
     if (!fs.existsSync(abs)) { warns.push(`Day ${day} 找不到圖片資料夾 ${dir}`); return []; }
     files = fs.readdirSync(abs).filter((f) => f.endsWith('.png')).sort().map((f) => dir + '/' + f);
   }
+  // 影片貼文只拿一張圖當封面（首頁縮圖、影片還沒播時的畫面）；資料夾有 cover.png 就用它（D150～152 資料夾裡留有舊圖卡）
+  if (isVideo) { const c = files.find((f) => f.endsWith('/cover.png')); return (c ? [c] : files.slice(0, 1)).map((f) => RAW + f); }
   if (files.length !== want) warns.push(`Day ${day} 圖片 ${files.length} 張，貼文記 ${want} 張`);
   return files.map((f) => RAW + f);
 }
@@ -218,6 +224,7 @@ function explainHtml(day) {
 
 // 輪播圖：CSS scroll-snap 橫向滑動；多張才有箭頭、圓點與張數，沒有 JS 也能手滑
 function carousel(p) {
+  if (p.video) return `<div class="car one"><div class="track"><video controls playsinline preload="metadata"${p.images[0] ? ` poster="${p.images[0]}"` : ''} src="${p.video}" aria-label="Day ${p.day} 影片"></video></div></div>`;
   const imgs = p.images.length ? p.images : (p.cover ? [p.cover] : []); // 沒有圖卡的舊文用站內封面圖
   if (!imgs.length) return '';
   const n = imgs.length;
@@ -513,7 +520,7 @@ posts.forEach((p, i) => {
     img: p.images[0] || p.cover || '',
     depth: '../../',
     body: `<header class="top slim"><a class="back" href="../../" onclick="try{var r=new window.URL(document.referrer);if(r.origin===location.origin&&r.pathname==='/'){history.back();return false}}catch(e){}">← 全部貼文</a></header>
-<main id="main"><article class="post${p.images.length || p.cover ? "" : " nocar"}">
+<main id="main"><article class="post${p.images.length || p.cover || p.video ? "" : " nocar"}">
   <div class="head">
     <h1><span class="day">Day ${p.day}</span>${esc(p.title)}</h1>
     <time>${p.date}</time>
