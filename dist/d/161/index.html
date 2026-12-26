@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<script>(function(){var T=[["2026-12-09","2026-12-26","xmas"],["2026-12-27","2027-01-03","new-year"],["2027-01-30","2027-02-12","cny"],["2027-02-13","2027-02-15","valentine"],["2027-02-18","2027-02-21","lantern"],["2027-03-31","2027-04-04","children"],["2027-05-06","2027-05-09","mother"],["2027-06-05","2027-06-10","dragon"],["2027-08-05","2027-08-09","qixi"],["2027-09-10","2027-09-16","moon"],["2027-10-27","2027-11-01","halloween"],["2027-12-09","2027-12-26","xmas"],["2027-12-27","2028-01-02","new-year"]],d=new Date(),k=d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),q=/[?&]season=([a-z-]+)/.exec(location.search),s='';if(q)s=q[1]==='off'?'':q[1];else for(var i=0;i<T.length;i++)if(k>=T[i][0]&&k<=T[i][1]){s=T[i][2];break}if(s)document.documentElement.dataset.season=s})()</script>
+<title>Day 161｜今天介紹 progress indicator 進度條</title>
+<meta name="description" content="今天介紹 progress indicator 進度條">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Day 161｜今天介紹 progress indicator 進度條">
+<meta property="og:description" content="今天介紹 progress indicator 進度條">
+<meta property="og:image" content="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/D161/cover.png">
+<link rel="stylesheet" href="../../style.css">
+<script>(function(){var s=document.documentElement.dataset.season;if(s&&s!=="xmas"&&/^[a-z-]+$/.test(s))document.write('<link rel="stylesheet" href="../../seasons/'+s+'.css">')})()</script>
+<script>if(location.hostname==='yrrah-5i5.pages.dev'){var s=document.createElement('script');s.defer=true;s.src='https://static.cloudflareinsights.com/beacon.min.js';s.dataset.cfBeacon='{"token":"94e5999fd12342548a22a3ab26a9bfd4"}';document.head.appendChild(s)}</script>
+</head>
+<body>
+<a class="skip" href="#main">跳到內容</a>
+<nav class="nav"><div class="in"><a class="brand" href="../../" aria-label="Claude Code Everyday 首頁"><picture><source media="(prefers-color-scheme:dark)" srcset="../../logo-dark.png"><img src="../../logo-light.png" alt="Claude Code Everyday" width="280" height="26"></picture></a><div class="links"><a href="../../" aria-current="page">Tips</a><a href="../../skill/">Skill</a><a href="https://www.threads.com/@yrrah9_" rel="noopener" target="_blank">Threads <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a></div></div></nav>
+<header class="top slim"><a class="back" href="../../" onclick="try{var r=new window.URL(document.referrer);if(r.origin===location.origin&&r.pathname==='/'){history.back();return false}}catch(e){}">← 全部貼文</a></header>
+<main id="main"><article class="post">
+  <div class="head">
+    <h1><span class="day">Day 161</span>今天介紹 progress indicator 進度條</h1>
+    <time>2026-12-26</time>
+    <div class="text"></div>
+  </div>
+  <div class="car one"><div class="track"><video controls playsinline preload="metadata" poster="https://raw.githubusercontent.com/yrrah95/threads-cards/main/tips/D161/cover.png" src="https://cdn.jsdelivr.net/gh/yrrah95/threads-cards@main/tips/D161/video.mp4" aria-label="Day 161 影片"></video></div></div>
+  <div class="act">
+    
+    
+    <p class="src"><a href="https://www.threads.com/@yrrah9_" rel="noopener">到 Threads 追蹤 @yrrah9_</a></p>
+  </div>
+  <section class="explain"><div class="ex"><h2>這是什麼</h2><p>進度條（<code>progress indicator</code>）告訴你兩件事。<br>第一件：系統還在處理你剛才的動作。<br>第二件：大約還要多久。<br>影片示範的是會填滿的長條。<br>填滿的部分是做完的，空白的部分是還沒做的。<br>英文 <code>progress indicator</code> 的範圍比較大，轉圈動畫也算在內。</p></div><div class="ex"><h2>什麼時候用</h2><p>設計研究機構 NN/g 的建議：</p><ul><li>超過約 1 秒的動作，就要顯示進度。</li><li>2 到 10 秒的動作，用循環播放的動畫。</li><li>10 秒以上的動作，用顯示完成比例的進度條。</li></ul></div><div class="ex"><h2>做的時候注意</h2><p>微軟的設計指南寫了三點：</p><ul><li>進度條只往前走，不倒退。</li><li>進度條不重新開始。</li><li>工作做完，進度條才到 100%。</li></ul></div><div class="ex"><h2>例子</h2><ul><li>iPhone 更新：更新後，畫面會顯示 Apple 標誌和進度條。</li><li>Windows 檔案總管：微軟設計指南用複製檔案當例子。這份指南寫於 Windows 7 時期。</li><li>WeTransfer：NN/g 在 2014 年的文章舉它當例子。它用動畫加文字顯示進度。</li></ul></div><div class="ex"><h2>出處</h2><ul><li>https://www.nngroup.com/articles/progress-indicators/</li><li>https://learn.microsoft.com/en-us/windows/win32/uxguide/progress-bars</li><li>https://support.apple.com/en-us/102317</li><li>https://support.apple.com/zh-tw/102317</li></ul></div></section>
+  <nav class="pn"><a href="../160/">← Day 160</a></nav>
+</article></main>
+<footer class="foot"><div class="in"><span class="r"><a href="https://www.threads.com/@yrrah9_" rel="noopener" target="_blank">Threads @yrrah9_ <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7M8 7h9v9"/></svg></a><span>網站更新於 2026-12-26</span></span></div></footer>
+<button type="button" class="totop" id="totop" aria-label="回到最上面"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(function(){var b=document.getElementById('totop');function f(){b.classList.toggle('show',window.scrollY>500)}addEventListener('scroll',f,{passive:true});f();b.onclick=function(){window.scrollTo({top:0,behavior:'smooth'})}})();</script>
+</body>
+</html>
