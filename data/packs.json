@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-29",
+ "fetched": "2026-12-31",
  "packs": [
   {
    "src": "obra",
@@ -7,8 +7,8 @@
    "name": "superpowers",
    "repo": "obra/superpowers",
    "url": "https://github.com/obra/superpowers",
-   "stars": 345278,
-   "pushed": "2026-12-25",
+   "stars": 346369,
+   "pushed": "2026-12-31",
    "license": "MIT",
    "archived": false,
    "desc": "An agentic skills framework & software development methodology that works.",
@@ -22,7 +22,7 @@
    "name": "mattpocock/skills",
    "repo": "mattpocock/skills",
    "url": "https://github.com/mattpocock/skills",
-   "stars": 359896,
+   "stars": 362932,
    "pushed": "2026-12-28",
    "license": "MIT",
    "archived": false,
@@ -39,7 +39,7 @@
    "name": "anthropics/skills",
    "repo": "anthropics/skills",
    "url": "https://github.com/anthropics/skills",
-   "stars": 213315,
+   "stars": 213897,
    "pushed": "2026-12-22",
    "license": "",
    "archived": false,
@@ -54,7 +54,7 @@
    "name": "ui-ux-pro-max",
    "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-   "stars": 175229,
+   "stars": 176961,
    "pushed": "2026-12-29",
    "license": "MIT",
    "archived": false,
@@ -69,8 +69,8 @@
    "name": "gstack",
    "repo": "garrytan/gstack",
    "url": "https://github.com/garrytan/gstack",
-   "stars": 146305,
-   "pushed": "2026-12-29",
+   "stars": 146633,
+   "pushed": "2026-12-31",
    "license": "MIT",
    "archived": false,
    "desc": "Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.",
@@ -84,8 +84,8 @@
    "name": "caveman",
    "repo": "JuliusBrussee/caveman",
    "url": "https://github.com/JuliusBrussee/caveman",
-   "stars": 129324,
-   "pushed": "2026-12-28",
+   "stars": 129672,
+   "pushed": "2026-12-29",
    "license": "Apache-2.0",
    "archived": false,
    "desc": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
@@ -99,8 +99,8 @@
    "name": "agent-skills",
    "repo": "addyosmani/agent-skills",
    "url": "https://github.com/addyosmani/agent-skills",
-   "stars": 127298,
-   "pushed": "2026-12-23",
+   "stars": 127642,
+   "pushed": "2026-12-30",
    "license": "MIT",
    "archived": false,
    "desc": "Production-grade engineering skills for AI coding agents.",
@@ -114,8 +114,8 @@
    "name": "impeccable",
    "repo": "pbakaus/impeccable",
    "url": "https://github.com/pbakaus/impeccable",
-   "stars": 132396,
-   "pushed": "2026-12-29",
+   "stars": 134383,
+   "pushed": "2026-12-31",
    "license": "Apache-2.0",
    "archived": false,
    "desc": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
@@ -129,8 +129,8 @@
    "name": "last30days",
    "repo": "mvanhorn/last30days-skill",
    "url": "https://github.com/mvanhorn/last30days-skill",
-   "stars": 88577,
-   "pushed": "2026-12-29",
+   "stars": 89094,
+   "pushed": "2026-12-31",
    "license": "MIT",
    "archived": false,
    "desc": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
@@ -144,14 +144,14 @@
    "name": "diagram-design",
    "repo": "cathrynlavery/diagram-design",
    "url": "https://github.com/cathrynlavery/diagram-design",
-   "stars": 84623,
-   "pushed": "2026-12-28",
+   "stars": 84939,
+   "pushed": "2026-12-30",
    "license": "MIT",
    "archived": false,
    "desc": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
    "plugin": true,
    "hook": false,
-   "skillCount": 1
+   "skillCount": 2
   },
   {
    "src": "blader",
@@ -159,8 +159,8 @@
    "name": "humanizer",
    "repo": "blader/humanizer",
    "url": "https://github.com/blader/humanizer",
-   "stars": 85548,
-   "pushed": "2026-12-28",
+   "stars": 86181,
+   "pushed": "2026-12-30",
    "license": "MIT",
    "archived": false,
    "desc": "Agent skill that removes signs of AI-generated writing from text",
@@ -174,7 +174,7 @@
    "name": "i-have-adhd",
    "repo": "ayghri/i-have-adhd",
    "url": "https://github.com/ayghri/i-have-adhd",
-   "stars": 68103,
+   "stars": 68285,
    "pushed": "2026-12-10",
    "license": "MIT",
    "archived": false,
@@ -189,7 +189,7 @@
    "name": "marketingskills",
    "repo": "coreyhaines31/marketingskills",
    "url": "https://github.com/coreyhaines31/marketingskills",
-   "stars": 69228,
+   "stars": 70232,
    "pushed": "2026-12-29",
    "license": "MIT",
    "archived": false,
@@ -204,7 +204,7 @@
    "name": "emil/skills",
    "repo": "emilkowalski/skills",
    "url": "https://github.com/emilkowalski/skills",
-   "stars": 69065,
+   "stars": 69548,
    "pushed": "2026-12-28",
    "license": "MIT",
    "archived": false,
@@ -219,7 +219,7 @@
    "name": "hallmark",
    "repo": "Nutlope/hallmark",
    "url": "https://github.com/Nutlope/hallmark",
-   "stars": 73516,
+   "stars": 73915,
    "pushed": "2026-11-11",
    "license": "MIT",
    "archived": false,
@@ -234,7 +234,7 @@
    "name": "find-skills",
    "repo": "vercel-labs/skills",
    "url": "https://github.com/vercel-labs/skills",
-   "stars": 45609,
+   "stars": 45881,
    "pushed": "2026-12-29",
    "license": "MIT",
    "archived": false,
@@ -249,7 +249,7 @@
    "name": "humanizer-zh",
    "repo": "op7418/humanizer-zh",
    "url": "https://github.com/op7418/Humanizer-zh",
-   "stars": 25861,
+   "stars": 26004,
    "pushed": "2026-09-23",
    "license": "MIT",
    "archived": false,
@@ -264,8 +264,8 @@
    "name": "gbrain",
    "repo": "garrytan/gbrain",
    "url": "https://github.com/garrytan/gbrain",
-   "stars": 34970,
-   "pushed": "2026-12-29",
+   "stars": 35058,
+   "pushed": "2026-12-31",
    "license": "MIT",
    "archived": false,
    "desc": "Garry's Opinionated OpenClaw/Hermes Agent Brain",
@@ -279,7 +279,7 @@
    "name": "ponytail",
    "repo": "DietrichGebert/ponytail",
    "url": "https://github.com/DietrichGebert/ponytail",
-   "stars": 221485,
+   "stars": 222923,
    "pushed": "2026-12-14",
    "license": "MIT",
    "archived": false,
@@ -394,8 +394,8 @@
    "name": "claude-mem",
    "repo": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 124486,
-   "pushed": "2026-12-29",
+   "stars": 124727,
+   "pushed": "2026-12-31",
    "license": "Apache-2.0",
    "archived": false,
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
@@ -838,7 +838,7 @@
    "name": "taste-skill",
    "repo": "Leonxlnx/taste-skill",
    "url": "https://github.com/Leonxlnx/taste-skill",
-   "stars": 134788,
+   "stars": 135689,
    "pushed": "2026-12-28",
    "license": "MIT",
    "archived": false,
@@ -974,7 +974,7 @@
    "name": "Understand-Anything",
    "repo": "Egonex-AI/Understand-Anything",
    "url": "https://github.com/KnowifyLab/Understand-Anything",
-   "stars": 98170,
+   "stars": 98490,
    "pushed": "2026-12-27",
    "license": "MIT",
    "archived": false,
@@ -1061,8 +1061,8 @@
    "name": "hyperframes",
    "repo": "heygen-com/hyperframes",
    "url": "https://github.com/heygen-com/hyperframes",
-   "stars": 115945,
-   "pushed": "2026-12-29",
+   "stars": 117306,
+   "pushed": "2026-12-31",
    "license": "Apache-2.0",
    "archived": false,
    "desc": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
@@ -1295,7 +1295,7 @@
    "name": "scientific-agent-skills",
    "repo": "K-Dense-AI/scientific-agent-skills",
    "url": "https://github.com/K-Dense-AI/scientific-agent-skills",
-   "stars": 62092,
+   "stars": 62279,
    "pushed": "2026-12-28",
    "license": "MIT",
    "archived": false,
@@ -2551,7 +2551,7 @@
    "name": "obsidian-skills",
    "repo": "kepano/obsidian-skills",
    "url": "https://github.com/obsidianmd/obsidian-skills",
-   "stars": 60200,
+   "stars": 60333,
    "pushed": "2026-12-14",
    "license": "MIT",
    "archived": false,
@@ -2617,7 +2617,7 @@
    "name": "claude-plugins-official",
    "repo": "anthropics/claude-plugins-official",
    "url": "https://github.com/anthropics/claude-plugins-official",
-   "stars": 50880,
+   "stars": 51011,
    "pushed": "2026-12-25",
    "license": "Apache-2.0",
    "archived": false,
@@ -3068,7 +3068,7 @@
    "name": "wshobson/agents",
    "repo": "wshobson/agents",
    "url": "https://github.com/wshobson/agents",
-   "stars": 44232,
+   "stars": 44300,
    "pushed": "2026-12-28",
    "license": "MIT",
    "archived": false,
@@ -4387,14 +4387,14 @@
    "name": "oh-my-claudecode",
    "repo": "Yeachan-Heo/oh-my-claudecode",
    "url": "https://github.com/Yeachan-Heo/oh-my-claudecode",
-   "stars": 41459,
-   "pushed": "2026-12-29",
+   "stars": 41481,
+   "pushed": "2026-12-31",
    "license": "",
    "archived": false,
    "desc": "Teams-first Multi-agent orchestration for Claude Code",
    "plugin": true,
    "hook": true,
-   "skillCount": 197,
+   "skillCount": 199,
    "skills": [
     {
      "name": "commands",
@@ -4426,8 +4426,8 @@
     },
     {
      "name": "agent-doc-discipline",
-     "desc": "Writing-time discipline for documents agents consume (specs, tickets, the five surfaces) — every rule checkable with a why, steps before reference. Mandatory at drydock seed and launch C5; opt-in for other agent-facing edits.",
-     "orig": "Writing-time discipline for documents agents consume (specs, tickets, the five surfaces) — every rule checkable with a why, steps before reference. Mandatory at drydock seed and launch C5; opt-in for other agent-facing edits.",
+     "desc": "Rules for agent-read docs; required at drydock seed and launch C5, opt-in elsewhere.",
+     "orig": "Rules for agent-read docs; required at drydock seed and launch C5, opt-in elsewhere.",
      "path": "skills/agent-doc-discipline/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/agent-doc-discipline/SKILL.md"
     },
@@ -4468,8 +4468,8 @@
     },
     {
      "name": "ai-slop-cleaner",
-     "desc": "Clean AI-generated code slop with a regression-safe, deletion-first workflow; --comments audits comments, --agent-docs audits agent instructions, and --review is read-only",
-     "orig": "Clean AI-generated code slop with a regression-safe, deletion-first workflow; --comments audits comments, --agent-docs audits agent instructions, and --review is read-only",
+     "desc": "Clean AI code slop, deletion first; --comments, --agent-docs audit; --review is read-only.",
+     "orig": "Clean AI code slop, deletion first; --comments, --agent-docs audit; --review is read-only.",
      "path": "skills/ai-slop-cleaner/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ai-slop-cleaner/SKILL.md"
     },
@@ -4496,8 +4496,8 @@
     },
     {
      "name": "architect",
-     "desc": "Settle types and module shape before cross-boundary code: sketch two shapes, pick by ownership and caller load, record rejected alternatives. For a large or contested design, arena decides instead.",
-     "orig": "Settle types and module shape before cross-boundary code: sketch two shapes, pick by ownership and caller load, record rejected alternatives. For a large or contested design, arena decides instead.",
+     "desc": "Shape types and modules before cross-boundary code; for a large or contested design use arena.",
+     "orig": "Shape types and modules before cross-boundary code; for a large or contested design use arena.",
      "path": "skills/architect/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/architect/SKILL.md"
     },
@@ -4510,8 +4510,8 @@
     },
     {
      "name": "arena",
-     "desc": "Run parallel candidates at one brief and synthesize one artifact: isolated fan-out, rubric-first selection, an available judge from another vendor than the parent, and attributed grafts. Explicit opt-in only.",
-     "orig": "Run parallel candidates at one brief and synthesize one artifact: isolated fan-out, rubric-first selection, an available judge from another vendor than the parent, and attributed grafts. Explicit opt-in only.",
+     "desc": "Run parallel candidates on one brief, then synthesize one artifact. Explicit opt-in only.",
+     "orig": "Run parallel candidates on one brief, then synthesize one artifact. Explicit opt-in only.",
      "path": "skills/arena/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/arena/SKILL.md"
     },
@@ -4531,8 +4531,8 @@
     },
     {
      "name": "ask",
-     "desc": "Process-first advisor routing for Claude, Codex, Gemini, Antigravity, Grok, Cursor, or Muse via `omc ask`, with artifact capture and no raw CLI assembly",
-     "orig": "Process-first advisor routing for Claude, Codex, Gemini, Antigravity, Grok, Cursor, or Muse via `omc ask`, with artifact capture and no raw CLI assembly",
+     "desc": "Process-first advisor routing: ask Claude, Codex, Gemini, Grok, Cursor, Muse, Antigravity.",
+     "orig": "Process-first advisor routing: ask Claude, Codex, Gemini, Grok, Cursor, Muse, Antigravity.",
      "path": "skills/ask/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ask/SKILL.md"
     },
@@ -4552,17 +4552,24 @@
     },
     {
      "name": "autoresearch",
-     "desc": "Stateful single-mission improvement loop with strict evaluator contract, markdown decision logs, and max-runtime stop behavior",
-     "orig": "Stateful single-mission improvement loop with strict evaluator contract, markdown decision logs, and max-runtime stop behavior",
+     "desc": "Stateful improvement loop for one mission: strict evaluator, decision logs, max-runtime stop.",
+     "orig": "Stateful improvement loop for one mission: strict evaluator, decision logs, max-runtime stop.",
      "path": "skills/autoresearch/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/autoresearch/SKILL.md"
     },
     {
      "name": "babysit",
-     "desc": "Capture one explicit repository/PR observation with native watch-pr (or classify a supplied one), fix the reported blockers, and stop at merge-readiness. Never merges, rebases, or force-pushes.",
-     "orig": "Capture one explicit repository/PR observation with native watch-pr (or classify a supplied one), fix the reported blockers, and stop at merge-readiness. Never merges, rebases, or force-pushes.",
+     "desc": "Watch one repo/PR, fix reported blockers, stop at merge-readiness. Never merges or force-pushes.",
+     "orig": "Watch one repo/PR, fix reported blockers, stop at merge-readiness. Never merges or force-pushes.",
      "path": "skills/babysit/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/babysit/SKILL.md"
+    },
+    {
+     "name": "bash-stats",
+     "desc": "Show the tool-result compression savings with omc compress stats. Manual only; the user runs it.",
+     "orig": "Show the tool-result compression savings with omc compress stats. Manual only; the user runs it.",
+     "path": "skills/bash-stats/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/bash-stats/SKILL.md"
     },
     {
      "name": "beads",
@@ -4573,15 +4580,15 @@
     },
     {
      "name": "benchmark-checklist",
-     "desc": "Vet a measurement before running, reporting, or acting on it. Set claim and threshold. Check real work, production tuning, limiter, repeated runs, and physical limits. Give a one-run ballpark only on explicit request.",
-     "orig": "Vet a measurement before running, reporting, or acting on it. Set claim and threshold. Check real work, production tuning, limiter, repeated runs, and physical limits. Give a one-run ballpark only on explicit request.",
+     "desc": "Vet a measurement before running, reporting or acting on it: claim, threshold, repeats, limiter.",
+     "orig": "Vet a measurement before running, reporting or acting on it: claim, threshold, repeats, limiter.",
      "path": "skills/benchmark-checklist/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/benchmark-checklist/SKILL.md"
     },
     {
      "name": "blast-radius",
-     "desc": "Find what a change could break beyond the diff. Test safety facts, pinned dependencies, timing and format consumers with real code. Separate confirmed risks, checked-cleared cases, and unverified claims.",
-     "orig": "Find what a change could break beyond the diff. Test safety facts, pinned dependencies, timing and format consumers with real code. Separate confirmed risks, checked-cleared cases, and unverified claims.",
+     "desc": "Find what real code a change could break beyond the diff: pinned deps, timing, format consumers.",
+     "orig": "Find what real code a change could break beyond the diff: pinned deps, timing, format consumers.",
      "path": "skills/blast-radius/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/blast-radius/SKILL.md"
     },
@@ -4615,31 +4622,24 @@
     },
     {
      "name": "bro",
-     "desc": "Restate the last technical message in plain human language — no jargon, no shorthand, every fact and number kept. For 'say it plainly' or when a reply was too dense.",
-     "orig": "Restate the last technical message in plain human language — no jargon, no shorthand, every fact and number kept. For 'say it plainly' or when a reply was too dense.",
+     "desc": "Restate the last technical message in plain language, keeping every fact. For 'say it plainly'.",
+     "orig": "Restate the last technical message in plain language, keeping every fact. For 'say it plainly'.",
      "path": "skills/bro/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/bro/SKILL.md"
     },
     {
      "name": "browser",
-     "desc": "Drive a controlled Chrome through Playwright MCP, with named profiles, shared sessions, a dialog guard and a doctor command. Use when a task needs a real browser page, not a fetch.",
-     "orig": "Drive a controlled Chrome through Playwright MCP, with named profiles, shared sessions, a dialog guard and a doctor command. Use when a task needs a real browser page, not a fetch.",
+     "desc": "Drive a controlled Chrome or Firefox through Playwright MCP, with named profiles, shared sessions, a dialog guard and a doctor command. Use when a task needs a real browser page, not a fetch.",
+     "orig": "Drive a controlled Chrome or Firefox through Playwright MCP, with named profiles, shared sessions, a dialog guard and a doctor command. Use when a task needs a real browser page, not a fetch.",
      "path": "skills/browser/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/browser/SKILL.md"
     },
     {
      "name": "cancel",
-     "desc": "Cancel any active OMC mode (autopilot, ralph, ultragoal, swarm, ultrapilot, pipeline, team) and clean up retired legacy state",
-     "orig": "Cancel any active OMC mode (autopilot, ralph, ultragoal, swarm, ultrapilot, pipeline, team) and clean up retired legacy state",
+     "desc": "Cancel any OMC mode (autopilot, autoresearch, ralph, ultragoal, swarm, pipeline, team).",
+     "orig": "Cancel any OMC mode (autopilot, autoresearch, ralph, ultragoal, swarm, pipeline, team).",
      "path": "skills/cancel/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/cancel/SKILL.md"
-    },
-    {
-     "name": "ccg",
-     "desc": "Removed in 5.0.0. Points to ask and team and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to ask and team and forwards the task there; runs no workflow of its own.",
-     "path": "skills/ccg/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ccg/SKILL.md"
     },
     {
      "name": "co-change",
@@ -4664,8 +4664,8 @@
     },
     {
      "name": "computer-use",
-     "desc": "Desktop control through the qwen-cua-driver MCP server, opt-in with OMC_COMPUTER=1: read the window state before acting, verify after, and stop at guard denials.",
-     "orig": "Desktop control through the qwen-cua-driver MCP server, opt-in with OMC_COMPUTER=1: read the window state before acting, verify after, and stop at guard denials.",
+     "desc": "Desktop control via qwen-cua-driver MCP, opt-in with OMC_COMPUTER=1; verify each action.",
+     "orig": "Desktop control via qwen-cua-driver MCP, opt-in with OMC_COMPUTER=1; verify each action.",
      "path": "skills/computer-use/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/computer-use/SKILL.md"
     },
@@ -4699,29 +4699,29 @@
     },
     {
      "name": "correct",
-     "desc": "Eliminate recurring agent mistakes through architecture first, then types, actionable lint, observable tests, and irreducible prose. Prove each enforcement catches a real past mistake with the same command locally and in CI.",
-     "orig": "Eliminate recurring agent mistakes through architecture first, then types, actionable lint, observable tests, and irreducible prose. Prove each enforcement catches a real past mistake with the same command locally and in CI.",
+     "desc": "Eliminate recurring agent mistakes: architecture first, then types, lint, tests, prose.",
+     "orig": "Eliminate recurring agent mistakes: architecture first, then types, lint, tests, prose.",
      "path": "skills/correct/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/correct/SKILL.md"
     },
     {
      "name": "council",
-     "desc": "Manual multi-model council: send one task to several provider CLIs (codex, gemini, claude) in four phases, check their quotes against the evidence they received, and read the chair's synthesis from the run directory. Run it only when the user asks for a council.",
-     "orig": "Manual multi-model council: send one task to several provider CLIs (codex, gemini, claude) in four phases, check their quotes against the evidence they received, and read the chair's synthesis from the run directory. Run it only when the user asks for a council.",
+     "desc": "Manual multi-model council: send one task to several provider CLIs (codex, gemini, claude) in a chosen depth, with goals, personas and veto roles, check their quotes against the evidence they received, and read the chair's synthesis from the run directory. Run it only when the user asks for a…",
+     "orig": "Manual multi-model council: send one task to several provider CLIs (codex, gemini, claude) in a chosen depth, with goals, personas and veto roles, check their quotes against the evidence they received, and read the chair's synthesis from the run directory. Run it only when the user asks for a council.",
      "path": "skills/council/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/council/SKILL.md"
     },
     {
      "name": "create-formal-verification-skill",
-     "desc": "Verify one high-risk code promise with a suitable tool. Detect an actual-code break. Leave a project-local check with source coverage, assumptions, bounds, replay, and a synchronization commit.",
-     "orig": "Verify one high-risk code promise with a suitable tool. Detect an actual-code break. Leave a project-local check with source coverage, assumptions, bounds, replay, and a synchronization commit.",
+     "desc": "Create a project-local formal check for one high-risk code promise that catches actual code breaks.",
+     "orig": "Create a project-local formal check for one high-risk code promise that catches actual code breaks.",
      "path": "skills/create-formal-verification-skill/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/create-formal-verification-skill/SKILL.md"
     },
     {
      "name": "create-verification-skill",
-     "desc": "Generate the project's verify skill and feature map from executed repo commands and real user journeys. Include clean launch, instance checks, retained evidence, and owned cleanup for UI, CLI, service, or library behavior.",
-     "orig": "Generate the project's verify skill and feature map from executed repo commands and real user journeys. Include clean launch, instance checks, retained evidence, and owned cleanup for UI, CLI, service, or library behavior.",
+     "desc": "Generate the project's verify skill and feature map from executed commands, real user journeys.",
+     "orig": "Generate the project's verify skill and feature map from executed commands, real user journeys.",
      "path": "skills/create-verification-skill/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/create-verification-skill/SKILL.md"
     },
@@ -4741,8 +4741,8 @@
     },
     {
      "name": "debate",
-     "desc": "Multi-model debate on one decision. Stances from different model families answer through omc ask in rounds, a script tallies the verdicts with quorum and panel-independence checks, and the synthesis names the strongest surviving argument. Runs only when the user asks for it.",
-     "orig": "Multi-model debate on one decision. Stances from different model families answer through omc ask in rounds, a script tallies the verdicts with quorum and panel-independence checks, and the synthesis names the strongest surviving argument. Runs only when the user asks for it.",
+     "desc": "Multi-model debate on one decision. Seats from different model families answer each other over rounds through the council runner, answers below the quality gate get one elaboration, and a script tallies the verdicts with quorum and panel-independence checks. Runs only when the user asks for it.",
+     "orig": "Multi-model debate on one decision. Seats from different model families answer each other over rounds through the council runner, answers below the quality gate get one elaboration, and a script tallies the verdicts with quorum and panel-independence checks. Runs only when the user asks for it.",
      "path": "skills/debate/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/debate/SKILL.md"
     },
@@ -4752,13 +4752,6 @@
      "orig": "Diagnose the current OMC session or repo state using logs, traces, state, and focused reproduction",
      "path": "skills/debug/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/debug/SKILL.md"
-    },
-    {
-     "name": "deep-dive",
-     "desc": "Removed in 5.0.0. Points to /oh-my-claudecode:research and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to /oh-my-claudecode:research and forwards the task there; runs no workflow of its own.",
-     "path": "skills/deep-dive/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/deep-dive/SKILL.md"
     },
     {
      "name": "deep-interview",
@@ -4773,6 +4766,13 @@
      "orig": "Deep codebase initialization with hierarchical AGENTS.md documentation",
      "path": "skills/deepinit/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/deepinit/SKILL.md"
+    },
+    {
+     "name": "delegate",
+     "desc": "Permission levels for a delegate agent that acts through its own service account (mail, calendar) reached via an MCP server. Manual only.",
+     "orig": "Permission levels for a delegate agent that acts through its own service account (mail, calendar) reached via an MCP server. Manual only.",
+     "path": "skills/delegate/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/delegate/SKILL.md"
     },
     {
      "name": "design-audit",
@@ -4797,8 +4797,8 @@
     },
     {
      "name": "diagram",
-     "desc": "Use the smallest visual when prose must carry structure—control flow, call depth, module ownership, or change shape: pseudocode, call tree, component/file tree, Mermaid diagram, or diff. Skip it when prose already answers the question.",
-     "orig": "Use the smallest visual when prose must carry structure—control flow, call depth, module ownership, or change shape: pseudocode, call tree, component/file tree, Mermaid diagram, or diff. Skip it when prose already answers the question.",
+     "desc": "Show control flow as tree, Mermaid diagram, or diff. Skip it when prose already answers the question",
+     "orig": "Show control flow as tree, Mermaid diagram, or diff. Skip it when prose already answers the question",
      "path": "skills/diagram/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/diagram/SKILL.md"
     },
@@ -4831,9 +4831,16 @@
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/docs-audit/SKILL.md"
     },
     {
+     "name": "dream",
+     "desc": "Read-only dreaming pass over recent commits and .omc state that returns advisory proposals only. Manual use.",
+     "orig": "Read-only dreaming pass over recent commits and .omc state that returns advisory proposals only. Manual use.",
+     "path": "skills/dream/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/dream/SKILL.md"
+    },
+    {
      "name": "drydock",
-     "desc": "Lay the keel of the shipyard harness in any repo — the 4-pillar shared environment (Context, Rules, Tools, Standards), seeded as CLAUDE.md and GLOSSARY.md on day one. Run once per repo; re-run with --check to audit drift.",
-     "orig": "Lay the keel of the shipyard harness in any repo — the 4-pillar shared environment (Context, Rules, Tools, Standards), seeded as CLAUDE.md and GLOSSARY.md on day one. Run once per repo; re-run with --check to audit drift.",
+     "desc": "Lay the shipyard harness in a repo (CLAUDE.md, GLOSSARY.md). Run once; --check audits drift.",
+     "orig": "Lay the shipyard harness in a repo (CLAUDE.md, GLOSSARY.md). Run once; --check audits drift.",
      "path": "skills/drydock/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/drydock/SKILL.md"
     },
@@ -4873,6 +4880,13 @@
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/extragoal/SKILL.md"
     },
     {
+     "name": "features",
+     "desc": "Explain which OMC features exist and are on, and diagnose a feature that does not work. Shows effects before any change, and turns a feature on or off only after an explicit answer.",
+     "orig": "Explain which OMC features exist and are on, and diagnose a feature that does not work. Shows effects before any change, and turns a feature on or off only after an explicit answer.",
+     "path": "skills/features/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/features/SKILL.md"
+    },
+    {
      "name": "figma",
      "desc": "Route Figma work to the matching Figma skill module: design-to-code, building in Figma, Code Connect, shaders, diagrams, generative plugins, motion, FigJam, Slides, SwiftUI. Modules are fetched once under the user's consent.",
      "orig": "Route Figma work to the matching Figma skill module: design-to-code, building in Figma, Code Connect, shaders, diagrams, generative plugins, motion, FigJam, Slides, SwiftUI. Modules are fetched once under the user's consent.",
@@ -4881,8 +4895,8 @@
     },
     {
      "name": "figure-it-out",
-     "desc": "Design a rigorous bespoke playbook for a task no bundled skill fits — steps that each end in a check, verification commands, failure branches — stored where the checker validates and anchor-validated. For recurring unusual task shapes.",
-     "orig": "Design a rigorous bespoke playbook for a task no bundled skill fits — steps that each end in a check, verification commands, failure branches — stored where the checker validates and anchor-validated. For recurring unusual task shapes.",
+     "desc": "Design a bespoke playbook for a task no bundled skill fits. For recurring unusual task shapes.",
+     "orig": "Design a bespoke playbook for a task no bundled skill fits. For recurring unusual task shapes.",
      "path": "skills/figure-it-out/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/figure-it-out/SKILL.md"
     },
@@ -4895,22 +4909,29 @@
     },
     {
      "name": "fix-ci",
-     "desc": "Find the failing checks on the current PR, read their logs, classify the failure (real / flaky / environmental), fix the real ones with focused changes, and rerun to green with evidence. Use when CI is red and the failure is yours to fix.",
-     "orig": "Find the failing checks on the current PR, read their logs, classify the failure (real / flaky / environmental), fix the real ones with focused changes, and rerun to green with evidence. Use when CI is red and the failure is yours to fix.",
+     "desc": "Use when CI is red or PR checks fail: read logs, classify, fix real ones, rerun to green.",
+     "orig": "Use when CI is red or PR checks fail: read logs, classify, fix real ones, rerun to green.",
      "path": "skills/fix-ci/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/fix-ci/SKILL.md"
     },
     {
      "name": "fix-merge-conflicts",
-     "desc": "Resolve merge conflicts non-interactively: start the integration, read both sides' intent from their commits, preserve both intents, validate on the resolved tree. Never force-pushes shared branches.",
-     "orig": "Resolve merge conflicts non-interactively: start the integration, read both sides' intent from their commits, preserve both intents, validate on the resolved tree. Never force-pushes shared branches.",
+     "desc": "Resolve merge conflicts non-interactively, keeping both intents; never force-pushes.",
+     "orig": "Resolve merge conflicts non-interactively, keeping both intents; never force-pushes.",
      "path": "skills/fix-merge-conflicts/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/fix-merge-conflicts/SKILL.md"
     },
     {
+     "name": "follow-through",
+     "desc": "Track the promises the owner makes in authorized private chats. Reads new messages with omc commitments batch and proposes only the owner's own promises. Manual only.",
+     "orig": "Track the promises the owner makes in authorized private chats. Reads new messages with omc commitments batch and proposes only the owner's own promises. Manual only.",
+     "path": "skills/follow-through/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/follow-through/SKILL.md"
+    },
+    {
      "name": "get-pr-comments",
-     "desc": "Fetch and triage review threads on a PR: threads deduped with resolution state, each with a fix/dismiss/ask recommendation, bot findings read skeptically. Before addressing review feedback.",
-     "orig": "Fetch and triage review threads on a PR: threads deduped with resolution state, each with a fix/dismiss/ask recommendation, bot findings read skeptically. Before addressing review feedback.",
+     "desc": "Use before addressing PR review comments: fetch and triage threads, fix/dismiss/ask each.",
+     "orig": "Use before addressing PR review comments: fetch and triage threads, fix/dismiss/ask each.",
      "path": "skills/get-pr-comments/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/get-pr-comments/SKILL.md"
     },
@@ -4930,8 +4951,8 @@
     },
     {
      "name": "graph",
-     "desc": "Deterministic orchestration graph runtime - declarative DAG pipelines with journal-based crash recovery",
-     "orig": "Deterministic orchestration graph runtime - declarative DAG pipelines with journal-based crash recovery",
+     "desc": "Deterministic orchestration graph runtime: declarative DAG pipelines, journal crash recovery.",
+     "orig": "Deterministic orchestration graph runtime: declarative DAG pipelines, journal crash recovery.",
      "path": "skills/graph/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/graph/SKILL.md"
     },
@@ -4965,8 +4986,8 @@
     },
     {
      "name": "hillclimb",
-     "desc": "Sustained single-metric improvement loop — hypothesis, before/after measurement against a fixed baseline, decision log, one accepted commit per verified win. For targets climbed over multiple rounds; not one-off fixes.",
-     "orig": "Sustained single-metric improvement loop — hypothesis, before/after measurement against a fixed baseline, decision log, one accepted commit per verified win. For targets climbed over multiple rounds; not one-off fixes.",
+     "desc": "Sustained single-metric improvement loop, measured before and after. Not for one-off fixes.",
+     "orig": "Sustained single-metric improvement loop, measured before and after. Not for one-off fixes.",
      "path": "skills/hillclimb/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/hillclimb/SKILL.md"
     },
@@ -4979,8 +5000,8 @@
     },
     {
      "name": "how",
-     "desc": "Explain how a subsystem works in one read-only walkthrough. For onboarding, answering how X works, or preparing to change unfamiliar code.",
-     "orig": "Explain how a subsystem works in one read-only walkthrough. For onboarding, answering how X works, or preparing to change unfamiliar code.",
+     "desc": "Explain how X works, read-only; for onboarding or before changing unfamiliar code.",
+     "orig": "Explain how X works, read-only; for onboarding or before changing unfamiliar code.",
      "path": "skills/how/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/how/SKILL.md"
     },
@@ -5000,8 +5021,8 @@
     },
     {
      "name": "in-your-own-words",
-     "desc": "Restate the user's goal, the problem, and the success check in your own words. Honor an explicit request even for a clear or routine brief, without adding an approval gate.",
-     "orig": "Restate the user's goal, the problem, and the success check in your own words. Honor an explicit request even for a clear or routine brief, without adding an approval gate.",
+     "desc": "Restate the user's goal, problem and success check in your own words. Honor explicit requests.",
+     "orig": "Restate the user's goal, problem and success check in your own words. Honor explicit requests.",
      "path": "skills/in-your-own-words/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/in-your-own-words/SKILL.md"
     },
@@ -5028,8 +5049,8 @@
     },
     {
      "name": "interrogate",
-     "desc": "Adversarial review of a design or the merge-base-through-working-tree diff. Isolated reviewers prove failures with real runs, keep product files read-only, and report root-cause-deduplicated findings without fixes.",
-     "orig": "Adversarial review of a design or the merge-base-through-working-tree diff. Isolated reviewers prove failures with real runs, keep product files read-only, and report root-cause-deduplicated findings without fixes.",
+     "desc": "Adversarial review of a design or the working-tree diff, with real runs; reports, no fixes.",
+     "orig": "Adversarial review of a design or the working-tree diff, with real runs; reports, no fixes.",
      "path": "skills/interrogate/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/interrogate/SKILL.md"
     },
@@ -5049,15 +5070,15 @@
     },
     {
      "name": "ketchup-video",
-     "desc": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video.",
-     "orig": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video.",
+     "desc": "Catch up like /ketchup, as a short subtitled slide video. Use for /ketchup-video.",
+     "orig": "Catch up like /ketchup, as a short subtitled slide video. Use for /ketchup-video.",
      "path": "skills/ketchup-video/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ketchup-video/SKILL.md"
     },
     {
      "name": "ketchup",
-     "desc": "Catch up read-only since the user's last real message. Check current work and list every unresolved human-only decision, including older ones, with evidence, a recommendation, and option costs. For 'catch me up' after stepping away.",
-     "orig": "Catch up read-only since the user's last real message. Check current work and list every unresolved human-only decision, including older ones, with evidence, a recommendation, and option costs. For 'catch me up' after stepping away.",
+     "desc": "Read-only catch-up since the last real message: open human decisions. For 'catch me up'.",
+     "orig": "Read-only catch-up since the last real message: open human decisions. For 'catch me up'.",
      "path": "skills/ketchup/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ketchup/SKILL.md"
     },
@@ -5090,30 +5111,23 @@
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/learn-codebase/SKILL.md"
     },
     {
-     "name": "learner",
-     "desc": "Removed in 5.0.0. Points to /oh-my-claudecode:remember and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to /oh-my-claudecode:remember and forwards the task there; runs no workflow of its own.",
-     "path": "skills/learner/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/learner/SKILL.md"
-    },
-    {
      "name": "loft",
-     "desc": "Loft the shape before cutting steel — answer a design question prose cannot settle with a throwaway artifact. Use when a design question stalls in words, a navigator map carries a loft ticket, or a spec reaches \"we would have to see it\".",
-     "orig": "Loft the shape before cutting steel — answer a design question prose cannot settle with a throwaway artifact. Use when a design question stalls in words, a navigator map carries a loft ticket, or a spec reaches \"we would have to see it\".",
+     "desc": "Use when prose cannot settle a design question or a map has a loft ticket: build a throwaway.",
+     "orig": "Use when prose cannot settle a design question or a map has a loft ticket: build a throwaway.",
      "path": "skills/loft/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/loft/SKILL.md"
     },
     {
      "name": "maintain-formal-verification-skill",
-     "desc": "Re-sync formal checks after code changes. Run the old check first, inspect changes since the synchronization commit, update bindings and justified promise changes, replay failures, and report bugs or blocked checks.",
-     "orig": "Re-sync formal checks after code changes. Run the old check first, inspect changes since the synchronization commit, update bindings and justified promise changes, replay failures, and report bugs or blocked checks.",
+     "desc": "Re-sync formal checks after promise changes: replay, update bindings, report bugs, blocked checks.",
+     "orig": "Re-sync formal checks after promise changes: replay, update bindings, report bugs, blocked checks.",
      "path": "skills/maintain-formal-verification-skill/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/maintain-formal-verification-skill/SKILL.md"
     },
     {
      "name": "maintain-verification-skill",
-     "desc": "Keep a project's verification skill and feature map current. Run old instructions first, compare changed source, drive every feature live, and separate doc drift, driver gaps, product regressions, and blocked prerequisites.",
-     "orig": "Keep a project's verification skill and feature map current. Run old instructions first, compare changed source, drive every feature live, and separate doc drift, driver gaps, product regressions, and blocked prerequisites.",
+     "desc": "Keep the verification skill and feature map live; split drift, regressions, blocked checks.",
+     "orig": "Keep the verification skill and feature map live; split drift, regressions, blocked checks.",
      "path": "skills/maintain-verification-skill/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/maintain-verification-skill/SKILL.md"
     },
@@ -5139,11 +5153,11 @@
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/mcp-call/SKILL.md"
     },
     {
-     "name": "mcp-setup",
-     "desc": "Removed in 5.0.0. Points to Claude Code MCP configuration and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to Claude Code MCP configuration and forwards the task there; runs no workflow of its own.",
-     "path": "skills/mcp-setup/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/mcp-setup/SKILL.md"
+     "name": "media-gen",
+     "desc": "Generate speech audio, a song, or a video through Letta Cloud with the tts, generate_music and video_generate tools. Use only when the user explicitly asks for speech, music, or a video.",
+     "orig": "Generate speech audio, a song, or a video through Letta Cloud with the tts, generate_music and video_generate tools. Use only when the user explicitly asks for speech, music, or a video.",
+     "path": "skills/media-gen/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/media-gen/SKILL.md"
     },
     {
      "name": "mem-search",
@@ -5151,6 +5165,13 @@
      "orig": "Answer a question about an earlier session of this project: a decision, command or error.",
      "path": "skills/mem-search/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/mem-search/SKILL.md"
+    },
+    {
+     "name": "memory-palace",
+     "desc": "Write the memory palace HTML page and report its path",
+     "orig": "Write the memory palace HTML page and report its path",
+     "path": "skills/memory-palace/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/memory-palace/SKILL.md"
     },
     {
      "name": "memory-review",
@@ -5167,13 +5188,6 @@
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/merge-gate/SKILL.md"
     },
     {
-     "name": "merge-readiness",
-     "desc": "Removed in 5.0.0. Points to /oh-my-claudecode:omc-review and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to /oh-my-claudecode:omc-review and forwards the task there; runs no workflow of its own.",
-     "path": "skills/merge-readiness/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/merge-readiness/SKILL.md"
-    },
-    {
      "name": "migrate-config",
      "desc": "Import MCP servers, commands, skills and instructions from a Codex or Cursor setup into OMC, with a preview, a conflict check and a rollback id",
      "orig": "Import MCP servers, commands, skills and instructions from a Codex or Cursor setup into OMC, with a preview, a conflict check and a rollback id",
@@ -5182,15 +5196,15 @@
     },
     {
      "name": "minimal-code-discipline",
-     "desc": "YAGNI-ladder coding discipline for writing changes — existence-first, reuse before writing, dependency ladder, shortest correct diff, with non-negotiables that must never be minimized away",
-     "orig": "YAGNI-ladder coding discipline for writing changes — existence-first, reuse before writing, dependency ladder, shortest correct diff, with non-negotiables that must never be minimized away",
+     "desc": "Use when writing code: YAGNI, reuse first, shortest correct diff; never cut safety essentials.",
+     "orig": "Use when writing code: YAGNI, reuse first, shortest correct diff; never cut safety essentials.",
      "path": "skills/minimal-code-discipline/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/minimal-code-discipline/SKILL.md"
     },
     {
      "name": "minimal-prose-discipline",
-     "desc": "Writing-time discipline for the prose an agent speaks to a human (replies, reports, pointers): a protected core never rewritten (code, commands, paths, errors, negators, numbers), filler dies, no narration, auto-clarity where terse misleads",
-     "orig": "Writing-time discipline for the prose an agent speaks to a human (replies, reports, pointers): a protected core never rewritten (code, commands, paths, errors, negators, numbers), filler dies, no narration, auto-clarity where terse misleads",
+     "desc": "Use for replies and reports to humans: cut filler, keep code, errors, numbers and negations.",
+     "orig": "Use for replies and reports to humans: cut filler, keep code, errors, numbers and negations.",
      "path": "skills/minimal-prose-discipline/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/minimal-prose-discipline/SKILL.md"
     },
@@ -5203,8 +5217,8 @@
     },
     {
      "name": "models",
-     "desc": "Interactive setup for role-based model routing: edit team.roleRouting (provider, tier, per-provider reasoning effort; orchestrator model-only), check panel diversity, warn on missing provider CLIs.",
-     "orig": "Interactive setup for role-based model routing: edit team.roleRouting (provider, tier, per-provider reasoning effort; orchestrator model-only), check panel diversity, warn on missing provider CLIs.",
+     "desc": "Set model routing per role (team.roleRouting): provider, tier, effort; check panel diversity.",
+     "orig": "Set model routing per role (team.roleRouting): provider, tier, effort; check panel diversity.",
      "path": "skills/models/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/models/SKILL.md"
     },
@@ -5230,25 +5244,11 @@
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/omc-doctor/SKILL.md"
     },
     {
-     "name": "omc-reference",
-     "desc": "Removed in 5.0.0. Points to /oh-my-claudecode:wiki and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to /oh-my-claudecode:wiki and forwards the task there; runs no workflow of its own.",
-     "path": "skills/omc-reference/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/omc-reference/SKILL.md"
-    },
-    {
      "name": "omc-setup",
-     "desc": "Install or refresh oh-my-claudecode for plugin, npm, and local-dev setups from the canonical setup flow",
-     "orig": "Install or refresh oh-my-claudecode for plugin, npm, and local-dev setups from the canonical setup flow",
+     "desc": "Install or refresh oh-my-claudecode for plugin, npm, or local-dev setups.",
+     "orig": "Install or refresh oh-my-claudecode for plugin, npm, or local-dev setups.",
      "path": "skills/omc-setup/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/omc-setup/SKILL.md"
-    },
-    {
-     "name": "omc-teams",
-     "desc": "Removed in 5.0.0. Points to /oh-my-claudecode:team and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to /oh-my-claudecode:team and forwards the task there; runs no workflow of its own.",
-     "path": "skills/omc-teams/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/omc-teams/SKILL.md"
     },
     {
      "name": "one-three-one",
@@ -5280,8 +5280,8 @@
     },
     {
      "name": "personal-mode",
-     "desc": "Draft or update an opt-in working-style profile from corroborated transcripts in the active workspace. Cross-project evidence requires an explicit grant naming the projects and span.",
-     "orig": "Draft or update an opt-in working-style profile from corroborated transcripts in the active workspace. Cross-project evidence requires an explicit grant naming the projects and span.",
+     "desc": "Draft or update an opt-in working-style profile from transcripts; cross-project needs a grant.",
+     "orig": "Draft or update an opt-in working-style profile from transcripts; cross-project needs a grant.",
      "path": "skills/personal-mode/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/personal-mode/SKILL.md"
     },
@@ -5322,15 +5322,15 @@
     },
     {
      "name": "pr",
-     "desc": "Draft a PR body from OMC's paper trail — the smallest visual that proves the change, evidence consumed from the verify protocol (never re-collected), reversibility from the ADR test on the diff, glossary language throughout.",
-     "orig": "Draft a PR body from OMC's paper trail — the smallest visual that proves the change, evidence consumed from the verify protocol (never re-collected), reversibility from the ADR test on the diff, glossary language throughout.",
+     "desc": "Draft a PR body or description from OMC paper trail: proof visual, reversibility, glossary.",
+     "orig": "Draft a PR body or description from OMC paper trail: proof visual, reversibility, glossary.",
      "path": "skills/pr/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/pr/SKILL.md"
     },
     {
      "name": "principles",
-     "desc": "Twenty-four engineering principles in five groups, mapped to the lane carrying each — premise testing, root causes, honest verification, domain modeling, convergence, context discipline. For design, debugging, or delegation briefs.",
-     "orig": "Twenty-four engineering principles in five groups, mapped to the lane carrying each — premise testing, root causes, honest verification, domain modeling, convergence, context discipline. For design, debugging, or delegation briefs.",
+     "desc": "Twenty-four engineering principles for design, debugging, or delegation briefs.",
+     "orig": "Twenty-four engineering principles for design, debugging, or delegation briefs.",
      "path": "skills/principles/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/principles/SKILL.md"
     },
@@ -5356,6 +5356,13 @@
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/prompt-craft/SKILL.md"
     },
     {
+     "name": "provider-add",
+     "desc": "Connect a model provider to OMC with the import, proxy and doctor commands. Previews the profile, writes it only after an explicit yes, and runs one paid smoke test only after a second explicit yes. The user saves the key outside the chat. Manual only.",
+     "orig": "Connect a model provider to OMC with the import, proxy and doctor commands. Previews the profile, writes it only after an explicit yes, and runs one paid smoke test only after a second explicit yes. The user saves the key outside the chat. Manual only.",
+     "path": "skills/provider-add/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/provider-add/SKILL.md"
+    },
+    {
      "name": "ralph",
      "desc": "Self-referential loop until task completion with configurable verification reviewer",
      "orig": "Self-referential loop until task completion with configurable verification reviewer",
@@ -5371,8 +5378,8 @@
     },
     {
      "name": "recall",
-     "desc": "Reconstruct working context from artifacts in trust order — state files, notepad, verification ledger, decision trail, transcript tail — then report where work stands and the next action. After a break or crash.",
-     "orig": "Reconstruct working context from artifacts in trust order — state files, notepad, verification ledger, decision trail, transcript tail — then report where work stands and the next action. After a break or crash.",
+     "desc": "Reconstruct working context from artifacts after a break or crash, then name the next action.",
+     "orig": "Reconstruct working context from artifacts after a break or crash, then name the next action.",
      "path": "skills/recall/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/recall/SKILL.md"
     },
@@ -5399,15 +5406,15 @@
     },
     {
      "name": "reflect",
-     "desc": "Mine the session transcript for durable lessons. Propose skill edits, fix missed activations or suggest new skills via skillify. For banking marathon-session lessons.",
-     "orig": "Mine the session transcript for durable lessons. Propose skill edits, fix missed activations or suggest new skills via skillify. For banking marathon-session lessons.",
+     "desc": "Mine the session transcript for durable lessons; propose skill edits or new skills via skillify.",
+     "orig": "Mine the session transcript for durable lessons; propose skill edits or new skills via skillify.",
      "path": "skills/reflect/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/reflect/SKILL.md"
     },
     {
      "name": "reframe",
-     "desc": "Teach the expert words for what the user is building, borrowing the terms neighboring fields use for the same problem, then rewrite their description with them. For \\\"name this\\\" or a description that keeps missing the real concept.",
-     "orig": "Teach the expert words for what the user is building, borrowing the terms neighboring fields use for the same problem, then rewrite their description with them. For \\\"name this\\\" or a description that keeps missing the real concept.",
+     "desc": "Teach the expert words for what the user builds, then rewrite their description. For 'name this'.",
+     "orig": "Teach the expert words for what the user builds, then rewrite their description. For 'name this'.",
      "path": "skills/reframe/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/reframe/SKILL.md"
     },
@@ -5420,15 +5427,15 @@
     },
     {
      "name": "release",
-     "desc": "Generic release assistant — analyzes repo release rules, caches them in .omc/RELEASE_RULE.md, then guides the release",
-     "orig": "Generic release assistant — analyzes repo release rules, caches them in .omc/RELEASE_RULE.md, then guides the release",
+     "desc": "Release assistant: caches repo release rules in .omc/RELEASE_RULE.md, then guides release.",
+     "orig": "Release assistant: caches repo release rules in .omc/RELEASE_RULE.md, then guides release.",
      "path": "skills/release/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/release/SKILL.md"
     },
     {
      "name": "remember",
-     "desc": "Review reusable project knowledge and decide what belongs in project memory, notepad, or durable docs",
-     "orig": "Review reusable project knowledge and decide what belongs in project memory, notepad, or durable docs",
+     "desc": "Route knowledge to auto memory, project memory, notepad, CLAUDE.md, or durable docs.",
+     "orig": "Route knowledge to auto memory, project memory, notepad, CLAUDE.md, or durable docs.",
      "path": "skills/remember/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/remember/SKILL.md"
     },
@@ -5468,13 +5475,6 @@
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/review/SKILL.md"
     },
     {
-     "name": "sciomc",
-     "desc": "Removed in 5.0.0. Points to /oh-my-claudecode:research and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to /oh-my-claudecode:research and forwards the task there; runs no workflow of its own.",
-     "path": "skills/sciomc/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/sciomc/SKILL.md"
-    },
-    {
      "name": "screenpipe",
      "desc": "Search the screen (OCR) and audio history that a local Screenpipe service recorded, for a stated time window. Use only when the user asks to recall what was on screen or heard.",
      "orig": "Search the screen (OCR) and audio history that a local Screenpipe service recorded, for a stated time window. Use only when the user asks to recall what was on screen or heard.",
@@ -5483,8 +5483,8 @@
     },
     {
      "name": "sdd",
-     "desc": "Spec-Driven Development. Interview → spec with acceptance criteria → plan → test-first execution. `/sdd full` runs the 6-phase pipeline instead.",
-     "orig": "Spec-Driven Development. Interview → spec with acceptance criteria → plan → test-first execution. `/sdd full` runs the 6-phase pipeline instead.",
+     "desc": "Spec-Driven Development: interview, spec, plan, test-first. `/sdd full` runs 6 phases.",
+     "orig": "Spec-Driven Development: interview, spec, plan, test-first. `/sdd full` runs 6 phases.",
      "path": "skills/sdd/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/sdd/SKILL.md"
     },
@@ -5518,15 +5518,15 @@
     },
     {
      "name": "sharpen",
-     "desc": "Aim a vague task at its real target without overspecifying: name the consumer, the observable change, the done-check, and the non-goals; at most one question when a real fork remains.",
-     "orig": "Aim a vague task at its real target without overspecifying: name the consumer, the observable change, the done-check, and the non-goals; at most one question when a real fork remains.",
+     "desc": "Aim a vague task at its real target: name consumer, observable change, done-check, non-goals.",
+     "orig": "Aim a vague task at its real target: name consumer, observable change, done-check, non-goals.",
      "path": "skills/sharpen/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/sharpen/SKILL.md"
     },
     {
      "name": "show-me-your-work",
-     "desc": "Append-only decision trail for long or autonomous work: one TSV row per non-obvious decision — what was chosen, what was rejected and why, the deciding evidence. For work a human will audit later.",
-     "orig": "Append-only decision trail for long or autonomous work: one TSV row per non-obvious decision — what was chosen, what was rejected and why, the deciding evidence. For work a human will audit later.",
+     "desc": "Append-only decision trail for long or autonomous work: one TSV row per non-obvious decision.",
+     "orig": "Append-only decision trail for long or autonomous work: one TSV row per non-obvious decision.",
      "path": "skills/show-me-your-work/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/show-me-your-work/SKILL.md"
     },
@@ -5546,8 +5546,8 @@
     },
     {
      "name": "stacked-delivery",
-     "desc": "Deliver dependent changes as a linear PR stack. Bind executed verification receipts to exact repository, base SHA, and head SHA. Land bottom-up with human authority.",
-     "orig": "Deliver dependent changes as a linear PR stack. Bind executed verification receipts to exact repository, base SHA, and head SHA. Land bottom-up with human authority.",
+     "desc": "Deliver dependent changes as a PR stack; receipts bound to base/head SHA; human lands bottom-up.",
+     "orig": "Deliver dependent changes as a PR stack; receipts bound to base/head SHA; human lands bottom-up.",
      "path": "skills/stacked-delivery/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/stacked-delivery/SKILL.md"
     },
@@ -5560,8 +5560,8 @@
     },
     {
      "name": "statechart",
-     "desc": "Check a TLA+ model and draw its state graph, or inspect a Lean theorem's dependencies, tactic goals, and trust findings. Use for /statechart.",
-     "orig": "Check a TLA+ model and draw its state graph, or inspect a Lean theorem's dependencies, tactic goals, and trust findings. Use for /statechart.",
+     "desc": "Check a TLA+ model and draw its state graph, or inspect a Lean theorem. Use for /statechart.",
+     "orig": "Check a TLA+ model and draw its state graph, or inspect a Lean theorem. Use for /statechart.",
      "path": "skills/statechart/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/statechart/SKILL.md"
     },
@@ -5595,15 +5595,15 @@
     },
     {
      "name": "tdd",
-     "desc": "Test-first at pre-agreed seams — one test, one implementation, tracer-bullet red/green; independent expected values; substitutions only at the seam's boundary class; launch Phase 4 reference.",
-     "orig": "Test-first at pre-agreed seams — one test, one implementation, tracer-bullet red/green; independent expected values; substitutions only at the seam's boundary class; launch Phase 4 reference.",
+     "desc": "Test-first at pre-agreed seams: one test, one implementation, red/green; independent values.",
+     "orig": "Test-first at pre-agreed seams: one test, one implementation, red/green; independent values.",
      "path": "skills/tdd/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/tdd/SKILL.md"
     },
     {
      "name": "teach",
-     "desc": "Explain what something is, how it works, and why it has that shape. Use how and why investigations, infer the learner's baseline, and give the smallest complete explanation first. For onboarding and knowledge transfer.",
-     "orig": "Explain what something is, how it works, and why it has that shape. Use how and why investigations, infer the learner's baseline, and give the smallest complete explanation first. For onboarding and knowledge transfer.",
+     "desc": "Explain to a learner what, how and why at their level, smallest complete explanation first.",
+     "orig": "Explain to a learner what, how and why at their level, smallest complete explanation first.",
      "path": "skills/teach/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/teach/SKILL.md"
     },
@@ -5630,8 +5630,8 @@
     },
     {
      "name": "technical-writing",
-     "desc": "Write docs, RFCs, readmes, PR descriptions, and commit messages with one layered standard. Outcome first, one meaning one home, checkable statements, no filler. Use --unslop for AI writing patterns. Composes with minimal-prose-discipline.",
-     "orig": "Write docs, RFCs, readmes, PR descriptions, and commit messages with one layered standard. Outcome first, one meaning one home, checkable statements, no filler. Use --unslop for AI writing patterns. Composes with minimal-prose-discipline.",
+     "desc": "Write docs, RFCs, readmes, PR descriptions, commit messages: outcome first. --unslop for AI prose.",
+     "orig": "Write docs, RFCs, readmes, PR descriptions, commit messages: outcome first. --unslop for AI prose.",
      "path": "skills/technical-writing/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/technical-writing/SKILL.md"
     },
@@ -5658,10 +5658,17 @@
     },
     {
      "name": "trace",
-     "desc": "Evidence-driven tracing lane that orchestrates competing tracer hypotheses in Claude built-in team mode",
-     "orig": "Evidence-driven tracing lane that orchestrates competing tracer hypotheses in Claude built-in team mode",
+     "desc": "Evidence-driven tracing lane: competing tracer hypotheses in Claude built-in team mode.",
+     "orig": "Evidence-driven tracing lane: competing tracer hypotheses in Claude built-in team mode.",
      "path": "skills/trace/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/trace/SKILL.md"
+    },
+    {
+     "name": "tracker-triage",
+     "desc": "Triage a draft issue or a regression window with omc tracker. dupcheck finds a duplicate, a related issue, or a fix already in flight; bisect ranks the commits between two refs. Needs OMC_TRACKER=1; dupcheck also needs a logged-in gh. The output is evidence for a person, not a decision.",
+     "orig": "Triage a draft issue or a regression window with omc tracker. dupcheck finds a duplicate, a related issue, or a fix already in flight; bisect ranks the commits between two refs. Needs OMC_TRACKER=1; dupcheck also needs a logged-in gh. The output is evidence for a person, not a decision.",
+     "path": "skills/tracker-triage/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/tracker-triage/SKILL.md"
     },
     {
      "name": "tune",
@@ -5672,8 +5679,8 @@
     },
     {
      "name": "typescript-best-practices",
-     "desc": "TypeScript grounding for type-system discipline: schema-first boundaries, authoritative derived types, constructive total types, exhaustive unions, validated brands, and object arguments with hot-path exceptions.",
-     "orig": "TypeScript grounding for type-system discipline: schema-first boundaries, authoritative derived types, constructive total types, exhaustive unions, validated brands, and object arguments with hot-path exceptions.",
+     "desc": "TypeScript type discipline: schema-first boundaries, derived types, exhaustive unions.",
+     "orig": "TypeScript type discipline: schema-first boundaries, derived types, exhaustive unions.",
      "path": "skills/typescript-best-practices/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/typescript-best-practices/SKILL.md"
     },
@@ -5686,24 +5693,31 @@
     },
     {
      "name": "ultragoal",
-     "desc": "Durable multi-goal workflow that persists plan/ledger artifacts under .omc/ultragoal and prints Claude /goal handoff text for the active session",
-     "orig": "Durable multi-goal workflow that persists plan/ledger artifacts under .omc/ultragoal and prints Claude /goal handoff text for the active session",
+     "desc": "Durable multi-goal workflow: plan and ledger under .omc/ultragoal, /goal handoff text.",
+     "orig": "Durable multi-goal workflow: plan and ledger under .omc/ultragoal, /goal handoff text.",
      "path": "skills/ultragoal/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ultragoal/SKILL.md"
     },
     {
-     "name": "ultraqa",
-     "desc": "Removed in 5.0.0. Points to /oh-my-claudecode:verify and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to /oh-my-claudecode:verify and forwards the task there; runs no workflow of its own.",
-     "path": "skills/ultraqa/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ultraqa/SKILL.md"
+     "name": "undo",
+     "desc": "Show agent changes since a checkpoint; restore chosen files, or the whole tree after confirmation",
+     "orig": "Show agent changes since a checkpoint; restore chosen files, or the whole tree after confirmation",
+     "path": "skills/undo/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/undo/SKILL.md"
     },
     {
-     "name": "ultrawork",
-     "desc": "Removed in 5.0.0. Points to /oh-my-claudecode:execute and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to /oh-my-claudecode:execute and forwards the task there; runs no workflow of its own.",
-     "path": "skills/ultrawork/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ultrawork/SKILL.md"
+     "name": "ux-adversary",
+     "desc": "Roleplay a hostile first-time user of a web app, run their real tasks in a browser, and filter the complaints into RED, YELLOW, WHITE and GREEN before any ticket. Needs a browser tool; without one the skill stops.",
+     "orig": "Roleplay a hostile first-time user of a web app, run their real tasks in a browser, and filter the complaints into RED, YELLOW, WHITE and GREEN before any ticket. Needs a browser tool; without one the skill stops.",
+     "path": "skills/ux-adversary/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/ux-adversary/SKILL.md"
+    },
+    {
+     "name": "verify-pr",
+     "desc": "Deep verification of one pull request: run the PR code in a container, prove A/B against the base, check the artifacts, and publish the checked verdict only on an explicit request. Manual only; it runs untrusted code.",
+     "orig": "Deep verification of one pull request: run the PR code in a container, prove A/B against the base, check the artifacts, and publish the checked verdict only on an explicit request. Manual only; it runs untrusted code.",
+     "path": "skills/verify-pr/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/verify-pr/SKILL.md"
     },
     {
      "name": "verify",
@@ -5734,6 +5748,13 @@
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/visual-verdict/SKILL.md"
     },
     {
+     "name": "web-dogfood",
+     "desc": "Exploratory QA of a web app through a browser: plan the scope, explore, collect evidence, categorize by severity and category, and write a report. Use for finding bugs, not for a fetch of one page.",
+     "orig": "Exploratory QA of a web app through a browser: plan the scope, explore, collect evidence, categorize by severity and category, and write a report. Use for finding bugs, not for a fetch of one page.",
+     "path": "skills/web-dogfood/SKILL.md",
+     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/web-dogfood/SKILL.md"
+    },
+    {
      "name": "webchat",
      "desc": "Move code context to a web chat by the clipboard and apply its answer. Needs OMC_WEBCHAT=1.",
      "orig": "Move code context to a web chat by the clipboard and apply its answer. Needs OMC_WEBCHAT=1.",
@@ -5742,8 +5763,8 @@
     },
     {
      "name": "what-did-i-get-done",
-     "desc": "Summarize authored commits over a period, grouped by theme with commit-range evidence, mechanical churn separated, and unfinished branches named. For standups and 'what did I get done'.",
-     "orig": "Summarize authored commits over a period, grouped by theme with commit-range evidence, mechanical churn separated, and unfinished branches named. For standups and 'what did I get done'.",
+     "desc": "Summarize my commits over a period, grouped by theme. For standups and 'what did I get done'.",
+     "orig": "Summarize my commits over a period, grouped by theme. For standups and 'what did I get done'.",
      "path": "skills/what-did-i-get-done/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/what-did-i-get-done/SKILL.md"
     },
@@ -5756,8 +5777,8 @@
     },
     {
      "name": "why",
-     "desc": "Investigate why code is the way it is from evidence — human rulings verbatim, git archaeology, linked issues, incident records — every claim labeled evidence, inference, or guess. For 'why was this built this way'.",
-     "orig": "Investigate why code is the way it is from evidence — human rulings verbatim, git archaeology, linked issues, incident records — every claim labeled evidence, inference, or guess. For 'why was this built this way'.",
+     "desc": "Explain why code is this way, from evidence and git history. For 'why was this built this way'.",
+     "orig": "Explain why code is this way, from evidence and git history. For 'why was this built this way'.",
      "path": "skills/why/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/why/SKILL.md"
     },
@@ -5767,13 +5788,6 @@
      "orig": "LLM Wiki — persistent markdown knowledge base that compounds across sessions (Karpathy model)",
      "path": "skills/wiki/SKILL.md",
      "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/wiki/SKILL.md"
-    },
-    {
-     "name": "writer-memory",
-     "desc": "Removed in 5.0.0. Points to /oh-my-claudecode:remember and forwards the task there; runs no workflow of its own.",
-     "orig": "Removed in 5.0.0. Points to /oh-my-claudecode:remember and forwards the task there; runs no workflow of its own.",
-     "path": "skills/writer-memory/SKILL.md",
-     "url": "https://github.com/Yeachan-Heo/oh-my-claudecode/blob/main/skills/writer-memory/SKILL.md"
     }
    ]
   },
@@ -5783,8 +5797,8 @@
    "name": "claude-hud",
    "repo": "jarrodwatts/claude-hud",
    "url": "https://github.com/jarrodwatts/claude-hud",
-   "stars": 29452,
-   "pushed": "2026-12-17",
+   "stars": 29461,
+   "pushed": "2026-12-30",
    "license": "MIT",
    "archived": false,
    "desc": "A Claude Code plugin that shows what's happening - context usage, active tools, running agents, and todo progress",
@@ -5807,8 +5821,8 @@
    "name": "planning-with-files",
    "repo": "OthmanAdi/planning-with-files",
    "url": "https://github.com/OthmanAdi/planning-with-files",
-   "stars": 28857,
-   "pushed": "2026-12-28",
+   "stars": 28896,
+   "pushed": "2026-12-29",
    "license": "MIT",
    "archived": false,
    "desc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
@@ -5957,7 +5971,7 @@
    "name": "pm-skills",
    "repo": "phuryn/pm-skills",
    "url": "https://github.com/phuryn/pm-skills",
-   "stars": 29101,
+   "stars": 29144,
    "pushed": "2026-11-08",
    "license": "MIT",
    "archived": false,
@@ -6478,7 +6492,7 @@
    "name": "baoyu-skills",
    "repo": "JimLiu/baoyu-skills",
    "url": "https://github.com/JimLiu/baoyu-skills",
-   "stars": 28815,
+   "stars": 28873,
    "pushed": "2026-11-20",
    "license": "MIT",
    "archived": false,
@@ -6656,7 +6670,7 @@
    "name": "claude-seo",
    "repo": "AgriciDaniel/claude-seo",
    "url": "https://github.com/AgriciDaniel/claude-seo",
-   "stars": 37203,
+   "stars": 37381,
    "pushed": "2026-12-28",
    "license": "MIT",
    "archived": false,
@@ -6939,7 +6953,7 @@
    "name": "khazix-skills",
    "repo": "KKKKhazix/khazix-skills",
    "url": "https://github.com/KKKKhazix/khazix-skills",
-   "stars": 24939,
+   "stars": 25003,
    "pushed": "2026-12-26",
    "license": "MIT",
    "archived": false,
@@ -7005,14 +7019,14 @@
    "name": "google/skills",
    "repo": "google/skills",
    "url": "https://github.com/google/skills",
-   "stars": 27920,
-   "pushed": "2026-12-28",
+   "stars": 28026,
+   "pushed": "2026-12-31",
    "license": "Apache-2.0",
    "archived": false,
    "desc": "Agent Skills for Google products and technologies",
    "plugin": true,
    "hook": false,
-   "skillCount": 251,
+   "skillCount": 252,
    "skills": [
     {
      "name": "finding-google-skills",
@@ -7286,6 +7300,13 @@
      "orig": "Manage and query Agent Platform RAG Engine Corpora and retrieve grounded contexts using the Google GenAI SDK. Use when listing RAG corpora or files, inspecting a corpus, retrieving contexts, or generating content grounded in a RAG corpus. Do not use for standard database queries (use SQL/Spanner skills), Google Workspace RAG, or other RAG products like gRAG.",
      "path": "skills/cloud/agent-platform-rag-engine-management/SKILL.md",
      "url": "https://github.com/google/skills/blob/main/skills/cloud/agent-platform-rag-engine-management/SKILL.md"
+    },
+    {
+     "name": "agent-platform-semantic-governance",
+     "desc": "Provisions, inspects, and manages Semantic Governance (SGP) on Agent Gateway in Gemini Enterprise Agent Platform through the agents-cli sgp extension: the policy engine and its networking, natural-language governance policies, MCP server registration, dry-run enforcement, policy verdicts, and usage…",
+     "orig": "Provisions, inspects, and manages Semantic Governance (SGP) on Agent Gateway in Gemini Enterprise Agent Platform through the agents-cli sgp extension: the policy engine and its networking, natural-language governance policies, MCP server registration, dry-run enforcement, policy verdicts, and usage metrics. Use when a user asks to set up or tear down Semantic Governance, to check whether it is configured correctly or which agents it governs, to write, review, update, or delete a governance policy, to turn dry run on or off, to find out why a tool call was blocked or allowed, to count Semantic Governance requests, denials, tokens, or latency, or to create or remove its metrics dashboard. Don't use for building, deploying, or evaluating agents (use google-agents-cli-onboarding), for Agent Gateway security with Model Armor or Identity-Aware Proxy (use google-cloud-solution-multi-agent-security), or for Agent Gateway 403 egress errors caused by IAM policies (use agent-platform-troubleshooting).",
+     "path": "skills/cloud/agent-platform-semantic-governance/SKILL.md",
+     "url": "https://github.com/google/skills/blob/main/skills/cloud/agent-platform-semantic-governance/SKILL.md"
     },
     {
      "name": "agent-platform-skill-registry",
@@ -8779,14 +8800,14 @@
    "name": "Auto-claude-code-research-in-sleep",
    "repo": "wanshuiyin/Auto-claude-code-research-in-sleep",
    "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
-   "stars": 21448,
-   "pushed": "2026-12-29",
+   "stars": 21566,
+   "pushed": "2026-12-30",
    "license": "MIT",
    "archived": false,
    "desc": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
    "plugin": true,
    "hook": false,
-   "skillCount": 199,
+   "skillCount": 193,
    "skills": [
     {
      "name": "ablation-planner",
@@ -8829,13 +8850,6 @@
      "orig": "Autonomous research review loop using any OpenAI-compatible LLM API. Configure via llm-chat MCP server or environment variables. Trigger with \"auto review loop llm\" or \"llm review\".",
      "path": "skills/auto-review-loop-llm/SKILL.md",
      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/auto-review-loop-llm/SKILL.md"
-    },
-    {
-     "name": "auto-review-loop-minimax",
-     "desc": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
-     "orig": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
-     "path": "skills/auto-review-loop-minimax/SKILL.md",
-     "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/auto-review-loop-minimax/SKILL.md"
     },
     {
      "name": "auto-review-loop",
@@ -8962,13 +8976,6 @@
      "orig": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof.",
      "path": "skills/formula-derivation/SKILL.md",
      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/formula-derivation/SKILL.md"
-    },
-    {
-     "name": "gemini-search",
-     "desc": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-     "orig": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-     "path": "skills/gemini-search/SKILL.md",
-     "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/gemini-search/SKILL.md"
     },
     {
      "name": "grant-proposal",
@@ -9144,13 +9151,6 @@
      "orig": "DEFAULT poster pipeline — build an academic conference poster (ICML/NeurIPS/ICLR/CVPR/...) as a single HTML/CSS file with measurement-driven hard gates, real paper figures, a two-hue design-token system, and print-ready PDF via headless Chromium. Use when the user says \\\"做海报\\\", \\\"poster\\\", \\\"conference poster\\\", \\\"paper poster\\\", or asks to design/redo a research poster. Supersedes the retired LaTeX /paper-poster.",
      "path": "skills/paper-poster-html/SKILL.md",
      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-poster-html/SKILL.md"
-    },
-    {
-     "name": "paper-poster",
-     "desc": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-     "orig": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-     "path": "skills/paper-poster/SKILL.md",
-     "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/paper-poster/SKILL.md"
     },
     {
      "name": "paper-slides",
@@ -9545,13 +9545,6 @@
      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex/auto-review-loop-llm/SKILL.md"
     },
     {
-     "name": "auto-review-loop-minimax-skills-codex",
-     "desc": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \\\"auto review loop minimax\\\" or \\\"minimax review\\\".",
-     "orig": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \\\"auto review loop minimax\\\" or \\\"minimax review\\\".",
-     "path": "skills/skills-codex/auto-review-loop-minimax/SKILL.md",
-     "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex/auto-review-loop-minimax/SKILL.md"
-    },
-    {
      "name": "auto-review-loop-skills-codex",
      "desc": "Autonomous multi-round research review loop. Uses a fresh Codex agent or selected Gemini, Grok, or Claude Code reviewer, implements fixes, and re-reviews until positive assessment or max rounds reached. Use when user says \\\"auto review loop\\\", \\\"review until it passes\\\", or wants autonomous…",
      "orig": "Autonomous multi-round research review loop. Uses a fresh Codex agent or selected Gemini, Grok, or Claude Code reviewer, implements fixes, and re-reviews until positive assessment or max rounds reached. Use when user says \\\"auto review loop\\\", \\\"review until it passes\\\", or wants autonomous iterative improvement.",
@@ -9676,13 +9669,6 @@
      "orig": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object still needs to be chosen, or the user needs a coherent derivation package rather than a finished theorem proof.",
      "path": "skills/skills-codex/formula-derivation/SKILL.md",
      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex/formula-derivation/SKILL.md"
-    },
-    {
-     "name": "gemini-search-skills-codex",
-     "desc": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-     "orig": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-     "path": "skills/skills-codex/gemini-search/SKILL.md",
-     "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex/gemini-search/SKILL.md"
     },
     {
      "name": "grant-proposal-skills-codex",
@@ -9858,13 +9844,6 @@
      "orig": "DEFAULT poster pipeline — build an academic conference poster (ICML/NeurIPS/ICLR/CVPR/...) as a single HTML/CSS file with measurement-driven hard gates, real paper figures, a two-hue design-token system, and print-ready PDF via headless Chromium. Use when the user says \\\"做海报\\\", \\\"poster\\\", \\\"conference poster\\\", \\\"paper poster\\\", or asks to design/redo a research poster.",
      "path": "skills/skills-codex/paper-poster-html/SKILL.md",
      "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex/paper-poster-html/SKILL.md"
-    },
-    {
-     "name": "paper-poster-skills-codex",
-     "desc": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-     "orig": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-     "path": "skills/skills-codex/paper-poster/SKILL.md",
-     "url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep/blob/main/skills/skills-codex/paper-poster/SKILL.md"
     },
     {
      "name": "paper-slides-skills-codex",
@@ -10189,7 +10168,7 @@
    "name": "Agent-Skills-for-Context-Engineering",
    "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
    "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
-   "stars": 18592,
+   "stars": 18596,
    "pushed": "2026-12-24",
    "license": "MIT",
    "archived": false,
@@ -10416,7 +10395,7 @@
    "name": "Skill_Seekers",
    "repo": "yusufkaraaslan/Skill_Seekers",
    "url": "https://github.com/yusufkaraaslan/Skill_Seekers",
-   "stars": 15572,
+   "stars": 15585,
    "pushed": "2026-12-16",
    "license": "MIT",
    "archived": false,
@@ -10615,7 +10594,7 @@
    "name": "AI-Research-SKILLs",
    "repo": "Orchestra-Research/AI-Research-SKILLs",
    "url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
-   "stars": 15516,
+   "stars": 15558,
    "pushed": "2026-10-11",
    "license": "MIT",
    "archived": false,
@@ -11318,7 +11297,7 @@
    "name": "garden-skills",
    "repo": "ConardLi/garden-skills",
    "url": "https://github.com/ConardLi/garden-skills",
-   "stars": 17257,
+   "stars": 17303,
    "pushed": "2026-12-13",
    "license": "MIT",
    "archived": false,
@@ -11391,7 +11370,7 @@
    "name": "Kami",
    "repo": "tw93/Kami",
    "url": "https://github.com/tw93/Kami",
-   "stars": 12993,
+   "stars": 13360,
    "pushed": "2026-12-26",
    "license": "MIT",
    "archived": false,
@@ -11422,8 +11401,8 @@
    "name": "claude-skills",
    "repo": "Jeffallan/claude-skills",
    "url": "https://github.com/Jeffallan/claude-skills",
-   "stars": 12835,
-   "pushed": "2026-12-23",
+   "stars": 12852,
+   "pushed": "2026-12-30",
    "license": "MIT",
    "archived": false,
    "desc": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
@@ -11936,8 +11915,8 @@
    "name": "geo-seo-claude",
    "repo": "zubair-trabzada/geo-seo-claude",
    "url": "https://github.com/zubair-trabzada/geo-seo-claude",
-   "stars": 12577,
-   "pushed": "2026-12-29",
+   "stars": 12620,
+   "pushed": "2026-12-31",
    "license": "MIT",
    "archived": false,
    "desc": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community",
@@ -12065,7 +12044,7 @@
    "name": "visual-explainer",
    "repo": "nicobailon/visual-explainer",
    "url": "https://github.com/nicobailon/visual-explainer",
-   "stars": 11977,
+   "stars": 12005,
    "pushed": "2026-11-25",
    "license": "MIT",
    "archived": false,
@@ -12089,7 +12068,7 @@
    "name": "claude-ads",
    "repo": "AgriciDaniel/claude-ads",
    "url": "https://github.com/AgriciDaniel/claude-ads",
-   "stars": 12167,
+   "stars": 12205,
    "pushed": "2026-12-13",
    "license": "MIT",
    "archived": false,
@@ -12344,7 +12323,7 @@
    "name": "drawio-skill",
    "repo": "Agents365-ai/drawio-skill",
    "url": "https://github.com/Agents365-ai/drawio-skill",
-   "stars": 11533,
+   "stars": 11548,
    "pushed": "2026-12-29",
    "license": "",
    "archived": false,
@@ -12368,8 +12347,8 @@
    "name": "ui-skills",
    "repo": "ibelick/ui-skills",
    "url": "https://github.com/ibelick/ui-skills",
-   "stars": 12777,
-   "pushed": "2026-12-26",
+   "stars": 12808,
+   "pushed": "2026-12-30",
    "license": "MIT",
    "archived": false,
    "desc": "Skills for Design Engineers",
@@ -12384,8 +12363,8 @@
    "name": "jakubkrehel/skills",
    "repo": "jakubkrehel/skills",
    "url": "https://github.com/jakubkrehel/skills",
-   "stars": 14725,
-   "pushed": "2026-12-26",
+   "stars": 14806,
+   "pushed": "2026-12-30",
    "license": "MIT",
    "archived": false,
    "desc": "A collection of agent skills that help you build great interfaces.",
@@ -12520,7 +12499,7 @@
    "name": "android/skills",
    "repo": "android/skills",
    "url": "https://github.com/android/skills",
-   "stars": 11216,
+   "stars": 11242,
    "pushed": "2026-12-24",
    "license": "Apache-2.0",
    "archived": false,
@@ -12859,7 +12838,7 @@
    "name": "claude-obsidian",
    "repo": "AgriciDaniel/claude-obsidian",
    "url": "https://github.com/AgriciDaniel/claude-obsidian",
-   "stars": 17388,
+   "stars": 17419,
    "pushed": "2026-12-24",
    "license": "MIT",
    "archived": false,
@@ -12988,7 +12967,7 @@
    "name": "prompt-master",
    "repo": "nidhinjs/prompt-master",
    "url": "https://github.com/nidhinjs/prompt-master",
-   "stars": 17549,
+   "stars": 17624,
    "pushed": "2026-12-11",
    "license": "MIT",
    "archived": false,
@@ -13012,7 +12991,7 @@
    "name": "frontend-slides",
    "repo": "zarazhangrui/frontend-slides",
    "url": "https://github.com/zarazhangrui/frontend-slides",
-   "stars": 35262,
+   "stars": 35345,
    "pushed": "2026-06-23",
    "license": "MIT",
    "archived": false,
@@ -13043,7 +13022,7 @@
    "name": "security-audit-skill",
    "repo": "cloudflare/security-audit-skill",
    "url": "https://github.com/cloudflare/security-audit-skill",
-   "stars": 90946,
+   "stars": 91451,
    "pushed": "2026-12-17",
    "license": "MIT",
    "archived": false,
@@ -13074,7 +13053,7 @@
    "name": "huashu-design",
    "repo": "alchaincyf/huashu-design",
    "url": "https://github.com/alchaincyf/huashu-design",
-   "stars": 33002,
+   "stars": 33096,
    "pushed": "2026-12-29",
    "license": "MIT",
    "archived": false,
@@ -13098,8 +13077,8 @@
    "name": "archify",
    "repo": "tt-a1i/archify",
    "url": "https://github.com/tt-a1i/archify",
-   "stars": 115178,
-   "pushed": "2026-12-29",
+   "stars": 116105,
+   "pushed": "2026-12-30",
    "license": "Apache-2.0",
    "archived": false,
    "desc": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
@@ -13157,7 +13136,7 @@
    "name": "brag",
    "repo": "latent-spaces/brag",
    "url": "https://github.com/latent-spaces/brag",
-   "stars": 25078,
+   "stars": 25334,
    "pushed": "2026-12-21",
    "license": "MIT",
    "archived": false,
@@ -13188,7 +13167,7 @@
    "name": "lemo-opuscar",
    "repo": "lemomo-ai/lemo-opuscar",
    "url": "https://github.com/lemomo-ai/lemo-opuscar",
-   "stars": 34276,
+   "stars": 34798,
    "pushed": "2026-11-26",
    "license": "",
    "archived": false,
@@ -13219,7 +13198,7 @@
    "name": "video-shotcraft",
    "repo": "Vincentwei1021/video-shotcraft",
    "url": "https://github.com/Vincentwei1021/video-shotcraft",
-   "stars": 29730,
+   "stars": 30075,
    "pushed": "2026-12-29",
    "license": "Apache-2.0",
    "archived": false,
@@ -13243,8 +13222,8 @@
    "name": "SkillSpector",
    "repo": "NVIDIA/SkillSpector",
    "url": "https://github.com/NVIDIA/SkillSpector",
-   "stars": 31088,
-   "pushed": "2026-12-28",
+   "stars": 31305,
+   "pushed": "2026-12-31",
    "license": "Apache-2.0",
    "archived": false,
    "desc": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
@@ -13258,8 +13237,8 @@
    "name": "affaan-m/ECC",
    "repo": "affaan-m/ECC",
    "url": "https://github.com/affaan-m/ECC",
-   "stars": 331333,
-   "pushed": "2026-12-29",
+   "stars": 332420,
+   "pushed": "2026-12-31",
    "license": "MIT",
    "archived": false,
    "desc": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
@@ -13273,8 +13252,8 @@
    "name": "claude-code-templates",
    "repo": "davila7/claude-code-templates",
    "url": "https://github.com/davila7/claude-code-templates",
-   "stars": 35302,
-   "pushed": "2026-12-29",
+   "stars": 35357,
+   "pushed": "2026-12-31",
    "license": "MIT",
    "archived": false,
    "desc": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
@@ -13288,14 +13267,14 @@
    "name": "claude-skills",
    "repo": "alirezarezvani/claude-skills",
    "url": "https://github.com/alirezarezvani/claude-skills",
-   "stars": 31736,
-   "pushed": "2026-12-05",
+   "stars": 31811,
+   "pushed": "2026-12-31",
    "license": "MIT",
    "archived": false,
    "desc": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
    "plugin": true,
    "hook": true,
-   "skillCount": 502
+   "skillCount": 508
   },
   {
    "src": "x-mukul975-anthropic-cybersecurity-skills",
@@ -13303,7 +13282,7 @@
    "name": "Anthropic-Cybersecurity-Skills",
    "repo": "mukul975/Anthropic-Cybersecurity-Skills",
    "url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
-   "stars": 38331,
+   "stars": 38417,
    "pushed": "2026-12-28",
    "license": "Apache-2.0",
    "archived": false,
