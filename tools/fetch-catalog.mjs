@@ -6,7 +6,20 @@ import { fileURLToPath } from 'node:url';
 
 const here = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const cfg = JSON.parse(fs.readFileSync(path.join(here, 'data', 'catalog-sources.json'), 'utf8'));
-const get = async (u) => { const r = await fetch(u, { headers: { 'user-agent': 'yrrah-cc-catalog' } }); if (!r.ok) throw new Error(r.status + ' ' + u); return r; };
+// 每個請求 30 秒逾時、失敗重試一次；GITHUB_TOKEN（daily-refresh 從 gh 取得）只送給 api.github.com，避免被限流
+const get = async (u) => {
+  const headers = { 'user-agent': 'yrrah-cc-catalog' };
+  if (process.env.GITHUB_TOKEN && new URL(u).hostname === 'api.github.com') headers.authorization = 'Bearer ' + process.env.GITHUB_TOKEN;
+  let lastErr;
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try {
+      const r = await fetch(u, { headers, signal: AbortSignal.timeout(30 * 1000) });
+      if (!r.ok) throw new Error(r.status + ' ' + u);
+      return r;
+    } catch (e) { lastErr = e.name === 'TimeoutError' ? new Error('逾時 30 秒 ' + u) : e; }
+  }
+  throw lastErr;
+};
 
 // 讀 SKILL.md 開頭 frontmatter 的 description（支援單行、引號、| 與 > 多行）
 function descOf(md) {

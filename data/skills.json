@@ -1,5 +1,5 @@
 {
- "scanned": "2026-10-13",
+ "scanned": "2027-01-01",
  "groups": [
   "想清楚要做什麼",
   "寫程式",
@@ -35,7 +35,7 @@
    "say": "把 CEO／設計／工程／開發體驗四關審查一次跑完，中間自動決策不打斷你",
    "when": "計畫寫好了，想一次審完再動手。",
    "used": true,
-   "orig": "Auto-review pipeline — reads the full CEO, design, eng, and DX review skills from disk and runs them sequentially with auto-decisions using 6 decision principles. (gstack)",
+   "orig": "One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)",
    "ai": true
   },
   {
@@ -129,7 +129,7 @@
    "say": "gstack 那整套 skill 的總機，忘記該用哪一個就問它",
    "when": "記不起來 /spec /review /ship 誰負責什麼",
    "used": true,
-   "orig": "Router for the gstack skill suite. (gstack)",
+   "orig": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
    "ai": true
   },
   {
@@ -161,7 +161,7 @@
    "say": "YC 式產品諮詢，兩種模式：聊點子、或審一份已經寫好的計畫",
    "when": "有點子但不確定值不值得做。",
    "used": true,
-   "orig": "YC Office Hours — two modes. (gstack)",
+   "orig": "YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack)",
    "ai": true
   },
   {
@@ -171,7 +171,7 @@
    "say": "用創辦人的角度審計畫：這件事值不值得做、有沒有更該做的",
    "when": "怕自己在做一個做完也沒用的東西",
    "used": true,
-   "orig": "CEO/founder-mode plan review. (gstack)",
+   "orig": "CEO/founder-mode plan review. Use for: think bigger, expand scope, strategy review. (gstack)",
    "ai": true
   },
   {
@@ -181,17 +181,7 @@
    "say": "用設計師的眼睛審計畫，會跟你來回問，不是丟一份報告",
    "when": "計畫裡有畫面要給人看的部分",
    "used": true,
-   "orig": "Designer's eye plan review — interactive, like CEO and Eng review. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "plan-devex-review",
-   "src": "gstack",
-   "group": "想清楚要做什麼",
-   "say": "審「別人（或未來的你）要怎麼用這東西」順不順",
-   "when": "做的是工具、CLI、給人接的介面",
-   "used": false,
-   "orig": "Interactive developer experience plan review. (gstack)",
+   "orig": "Designer's eye plan review (interactive). Use for: design plan review, review ux plan. (gstack)",
    "ai": true
   },
   {
@@ -201,7 +191,7 @@
    "say": "用工程主管的角度審計畫：架構、測試、失敗模式",
    "when": "動手前想知道這個做法會不會半路撞牆",
    "used": true,
-   "orig": "Eng manager-mode plan review. (gstack)",
+   "orig": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a feature, review architecture. (gstack)",
    "ai": true
   },
   {
@@ -233,7 +223,7 @@
    "say": "把「我想做一個 X」變成寫得出程式的規格，分五個階段逼問細節",
    "when": "腦中有個想法但講不出細節的時候。這是 gstack 流水線的第一站",
    "used": true,
-   "orig": "Turn vague intent into a precise, executable spec in five phases. (gstack)",
+   "orig": "Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack)",
    "ai": true
   },
   {
@@ -244,7 +234,7 @@
    "when": "開新專案、新功能或大改動，而且還沒有規格；要寫含目標與範圍的 PRD 或需求文件；需求不清楚或含糊時。",
    "used": false,
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/spec-driven-development/SKILL.md",
-   "orig": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist as a vague idea. Use when a single requirement spans several independently testable capabilities and needs decomposing into a capability map of modules before specifying.",
+   "orig": "Creates specs before coding. Use when starting a new project, feature, or significant change and no specification exists yet. Use when drafting a PRD or requirements document with objectives and scope, or when requirements are unclear, ambiguous, or only exist as a vague idea. Use when a single requirement spans several independently testable capabilities and needs decomposing into a capability map of modules before specifying. Use when evolving a shipped spec — scoping a V1, deferring ideas to a V2 backlog, or writing a follow-up spec for a change to an existing feature.",
    "en": false,
    "ai": true
   },
@@ -355,16 +345,6 @@
    "ai": true
   },
   {
-   "name": "codex",
-   "src": "gstack",
-   "group": "寫程式",
-   "say": "把 OpenAI 的 Codex CLI 包起來用，有三種模式。",
-   "when": "想讓另一家的模型也看一次這段程式碼。",
-   "used": false,
-   "orig": "OpenAI Codex CLI wrapper — three modes. (gstack)",
-   "ai": true
-  },
-  {
    "name": "debugging-and-error-recovery",
    "src": "addyosmani",
    "group": "寫程式",
@@ -372,7 +352,7 @@
    "when": "測試失敗、建置壞掉、昨天還好的東西壞了、行為跟預期不符，或遇到任何意外錯誤時；需要查出什麼壞了、為什麼壞。",
    "used": false,
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/debugging-and-error-recovery/SKILL.md",
-   "orig": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing.",
+   "orig": "Guides systematic root-cause debugging. Use when tests fail, builds break, something that worked yesterday broke, behavior doesn't match expectations, or you encounter any unexpected error. Use when you need to figure out what broke and why — a systematic approach to finding and fixing the root cause rather than guessing. Use when asked what broke, why a test started failing, or why code throws, even when the diff, the function, or the stack trace is pasted inline and the cause looks obvious from reading it, so that the cause is named, the fix is minimal, and the reply says how to confirm it.",
    "en": false,
    "ai": true
   },
@@ -386,16 +366,6 @@
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/deprecation-and-migration/SKILL.md",
    "orig": "Manages deprecation and migration. Use when removing old systems, APIs, or features. Use when migrating users from one implementation to another. Use when migrating a database schema in production, such as renaming or dropping a column without downtime (expand/contract). Use when deciding whether to maintain or sunset existing code.",
    "en": false,
-   "ai": true
-  },
-  {
-   "name": "deslop-shared-libs",
-   "src": "gstack",
-   "group": "寫程式",
-   "say": "掃最近改過的程式碼，找出哪些重複出現的邏輯值得抽出來變成共用函式庫，而不是放任每個檔案各寫一份差不多、日後要改還要改五次的東西。",
-   "when": "剛做完一批功能、程式碼裡開始出現重複邏輯、想看看有沒有東西該抽成共用程式碼時用。",
-   "used": false,
-   "orig": "Find worthwhile shared-code extractions in recent work. (gstack)",
    "ai": true
   },
   {
@@ -472,16 +442,6 @@
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/incremental-implementation/SKILL.md",
    "orig": "Delivers changes incrementally in thin, verifiable slices. Use when implementing any feature or change that touches more than one file, or when picking up the next task from a plan. Use when rolling a change out behind a feature flag, when you're about to write a large amount of code at once, or when a task feels too big to land in one step.",
    "en": false,
-   "ai": true
-  },
-  {
-   "name": "investigate",
-   "src": "gstack",
-   "group": "寫程式",
-   "say": "系統化除錯，一路挖到真正的根因才停",
-   "when": "除錯兩三輪還沒頭緒的時候。這是你全域規則裡指定的觸發點",
-   "used": true,
-   "orig": "Systematic debugging with root cause investigation. (gstack)",
    "ai": true
   },
   {
@@ -577,16 +537,6 @@
    "ai": true
   },
   {
-   "name": "skillify",
-   "src": "gstack",
-   "group": "寫程式",
-   "say": "把剛剛成功跑完的 /scrape 流程固化成一個可以重複用的 skill",
-   "when": "同一個網站要一直抓、不想每次重講一遍",
-   "used": false,
-   "orig": "Codify the most recent successful /scrape flow into a permanent browser-skill on disk. (gstack)",
-   "ai": true
-  },
-  {
    "name": "source-driven-development",
    "src": "addyosmani",
    "group": "寫程式",
@@ -648,7 +598,7 @@
    "when": "實作任何邏輯、修任何 bug、改變任何行為時；需要證明程式有效、收到 bug 回報、或要修改既有程式碼時⋯⋯",
    "used": false,
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/test-driven-development/SKILL.md",
-   "orig": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing functionality. Use when asked to add tests to a function, fix a bug in it or change its behavior, even when the code is pasted inline and the request does not mention tests.",
+   "orig": "Drives development with tests using the red-green-refactor loop. Use when implementing any logic, fixing any bug, or changing any behavior. Use when you need to prove that code works, when a bug report arrives, or when you're about to modify existing functionality. Use when asked to add tests to a function, fix a bug in it or change its behavior, even when the code is pasted inline, the request does not mention tests and the answer looks obvious from reading it. The skill writes the failing test first and changes the function second, never the change alone.",
    "en": false,
    "ai": true
   },
@@ -699,26 +649,6 @@
    "ai": true
   },
   {
-   "name": "benchmark",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "用瀏覽器背景程序反覆量網站速度，比對這次有沒有變慢。",
-   "when": "改完前端，想確認沒有把載入速度弄壞。",
-   "used": false,
-   "orig": "Performance regression detection. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "benchmark-models",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "拿同一個 gstack 流程跑不同模型，比它們的結果與花費。",
-   "when": "想知道某個流程用哪個模型比較划算。",
-   "used": false,
-   "orig": "Cross-model benchmark for gstack skills. (gstack)",
-   "ai": true
-  },
-  {
    "name": "browser-testing-with-devtools",
    "src": "addyosmani",
    "group": "檢查與出貨",
@@ -728,16 +658,6 @@
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/browser-testing-with-devtools/SKILL.md",
    "orig": "Tests in real browsers via Chrome DevTools MCP. Use when building or debugging anything that runs in a browser. Use when you need to inspect the DOM, capture console errors, analyze network requests, profile performance, or verify visual output with real runtime data. Requires the chrome-devtools MCP server to be configured.",
    "en": false,
-   "ai": true
-  },
-  {
-   "name": "canary",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "上線之後盯一段時間，出事就叫你。",
-   "when": "剛部署完，想先看著別直接關掉。",
-   "used": false,
-   "orig": "Post-deploy canary monitoring. (gstack)",
    "ai": true
   },
   {
@@ -800,18 +720,8 @@
    "when": "合併任何改動之前；審查自己、其他 agent 或人寫的程式碼；需要在改動進入主分支前，從多個面向評估品質時。",
    "used": false,
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/code-review-and-quality/SKILL.md",
-   "orig": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to review a diff or a pull request, even when the diff is pasted inline.",
+   "orig": "Conducts multi-axis code review. Use before merging any change. Use when reviewing code written by yourself, another agent, or a human. Use when you need to assess code quality across multiple dimensions before it enters the main branch. Use when asked to review a diff or a pull request, even when the diff is pasted inline and the review looks quick to do from reading it.",
    "en": false,
-   "ai": true
-  },
-  {
-   "name": "devex-review",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "實際跑一遍，審「別人第一次用這東西順不順」",
-   "when": "做完工具想知道別人會不會卡在第一步",
-   "used": false,
-   "orig": "Live developer experience audit. (gstack)",
    "ai": true
   },
   {
@@ -839,36 +749,6 @@
    "ai": true
   },
   {
-   "name": "health",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "程式碼品質的儀表板",
-   "when": "想知道這個專案整體健康度",
-   "used": false,
-   "orig": "Code quality dashboard. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "land-and-deploy",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "合併分支之後接著部署，一路走完不用自己接手。",
-   "when": "PR 過了，要真的推上線。",
-   "used": false,
-   "orig": "Land and deploy workflow. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "landing-report",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "只讀不動的看板：現在有哪些東西排隊等著上線。",
-   "when": "想知道「還有什麼卡著沒出去」。",
-   "used": false,
-   "orig": "Read-only queue dashboard for workspace-aware ship. (gstack)",
-   "ai": true
-  },
-  {
    "name": "mattpocock-retro",
    "src": "mattpocock",
    "group": "檢查與出貨",
@@ -886,7 +766,7 @@
    "when": "有效能要求、懷疑效能退步、需要改善 Core Web Vitals 或載入時間、需要修 N+1 查詢模式時⋯⋯",
    "used": false,
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/performance-optimization/SKILL.md",
-   "orig": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks.",
+   "orig": "Optimizes application performance across frontend, backend, queries, and databases. Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks. Use when asked why code is slow or how to make it fast, even when the code is pasted inline and the fix looks obvious.",
    "en": false,
    "ai": true
   },
@@ -898,26 +778,6 @@
    "when": "要寫 PR 內文、不知道怎麼組織這次改動的說明時用。",
    "used": false,
    "orig": "Use when writing a PR body.",
-   "ai": true
-  },
-  {
-   "name": "qa",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "系統化測一個網站，找到 bug 順手修掉",
-   "when": "網頁做完想知道「到底會不會動」",
-   "used": true,
-   "orig": "Fix browser/API/CLI/job/worker/webhook bugs. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "qa-only",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "同上，但只給報告不動手改",
-   "when": "你想自己決定要修哪些",
-   "used": false,
-   "orig": "Report browser/API/CLI/job/worker/webhook bugs. (gstack)",
    "ai": true
   },
   {
@@ -945,23 +805,13 @@
    "ai": true
   },
   {
-   "name": "retro",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "每週工程回顧",
-   "when": "週末想回頭看這週做了什麼、哪裡卡住",
-   "used": false,
-   "orig": "Weekly engineering retrospective. (gstack)",
-   "ai": true
-  },
-  {
    "name": "review",
    "src": "gstack",
    "group": "檢查與出貨",
    "say": "進版之前的完整審查，會反覆跑到一輪沒有新發現為止",
    "when": "功能寫完、要合併之前。",
    "used": true,
-   "orig": "Pre-landing PR review. (gstack)",
+   "orig": "Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my diff, review this pr. (gstack)",
    "ai": true
   },
   {
@@ -985,16 +835,6 @@
    "ai": true
   },
   {
-   "name": "ship",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "出貨全流程：合併主線、跑測試、審 diff、升版號、寫 CHANGELOG、commit、push、開 PR",
-   "when": "東西做完要正式送出去。一旦開始就要走到 PR 開完",
-   "used": true,
-   "orig": "Ship workflow: detect + merge base branch, run tests, review diff, bump VERSION, update CHANGELOG, commit, push, create PR. (gstack)",
-   "ai": true
-  },
-  {
    "name": "shipping-and-launch",
    "src": "addyosmani",
    "group": "檢查與出貨",
@@ -1004,16 +844,6 @@
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/shipping-and-launch/SKILL.md",
    "orig": "Prepares production launches. Use when preparing to deploy to production, or when asking what needs to be in place before shipping. Use when you need a pre-launch checklist, when setting up monitoring, when planning a staged rollout, or when you need a rollback strategy.",
    "en": false,
-   "ai": true
-  },
-  {
-   "name": "test-audit",
-   "src": "gstack",
-   "group": "檢查與出貨",
-   "say": "掃過現有測試，找出價值不高或重複的測試，還有那些只為了讓測試能跑、其他地方根本用不到的程式碼，幫忙判斷哪些可以砍掉。",
-   "when": "測試數量變多但品質存疑、想清一波沒用的測試跟陪葬程式碼時用。",
-   "used": false,
-   "orig": "Find low-value or duplicate tests and the test-only code they keep alive. (gstack)",
    "ai": true
   },
   {
@@ -1100,7 +930,7 @@
    "when": "",
    "used": false,
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/design/SKILL.md",
-   "orig": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, or MuAPI AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.",
+   "orig": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads.",
    "en": false,
    "ai": true
   },
@@ -1111,7 +941,7 @@
    "say": "先搞懂你的產品、看過同類的做法，再提一整套設計系統並產字體與配色預覽",
    "when": "從零開始要決定一個站長什麼樣",
    "used": false,
-   "orig": "Design consultation: understands your product, researches the landscape, proposes a complete design system (aesthetic, typography, color, layout, spacing, motion), and generates font+color preview... (gstack)",
+   "orig": "Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for: design system, create a brand. (gstack)",
    "ai": true
   },
   {
@@ -1121,27 +951,7 @@
    "say": "把設計定稿產成可以直接上線的 HTML／CSS",
    "when": "設計方向敲定了，要變成真的頁面",
    "used": false,
-   "orig": "Design finalization: generates production-quality Pretext-native HTML/CSS. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "design-review",
-   "src": "gstack",
-   "group": "視覺與設計",
-   "say": "用設計師的眼睛挑毛病：間距亂、層級不對、AI 味、動畫太慢——然後直接修掉",
-   "when": "頁面做完了但總覺得哪裡怪",
-   "used": false,
-   "orig": "Designer's eye QA: finds visual inconsistency, spacing issues, hierarchy problems, AI slop patterns, and slow interactions — then fixes them. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "design-shotgun",
-   "src": "gstack",
-   "group": "視覺與設計",
-   "say": "一次生好幾個設計版本、開比較板、收你的意見再改",
-   "when": "不知道要哪個方向，想先看幾個再選。",
-   "used": false,
-   "orig": "Design shotgun: generate multiple AI design variants, open a comparison board, collect structured feedback, and iterate. (gstack)",
+   "orig": "Build a finished HTML page from a mockup, a plan or a description. Use for: build the design, code the mockup, make design real. (gstack)",
    "ai": true
   },
   {
@@ -1154,16 +964,6 @@
    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/.claude/skills/design-system/SKILL.md",
    "orig": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
    "en": false,
-   "ai": true
-  },
-  {
-   "name": "diagram",
-   "src": "gstack",
-   "group": "視覺與設計",
-   "say": "用一段英文描述（或 mermaid）產出三件套：原始碼、可以在 excalidraw.com 上編輯的檔案、和畫好的 SVG／PNG。",
-   "when": "要一張架構圖或流程圖，而且之後想自己搬位置。",
-   "used": false,
-   "orig": "Turn an English description (or mermaid source) into a diagram triplet: the source, an editable .excalidraw file you can open on excalidraw.com, and rendered SVG + PNG. (gstack)",
    "ai": true
   },
   {
@@ -1215,17 +1015,7 @@
    "say": "前端介面的設計總管：規劃、審查、修飾、加動畫，一共 24 個子指令，專門對付「一看就是 AI 做的」那種版面",
    "when": "網頁或畫面做完了想檢查、潤飾；或新畫面動手前先規劃。先在專案跑 /impeccable init",
    "used": false,
-   "orig": "Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface. Covers websites, landing pages, dashboards, product UI, app shells, components, forms, settings, onboarding, and empty states. Handles UX review, visual hierarchy, information architecture, cognitive load, accessibility, performance, responsive behavior, theming, anti-patterns, typography, fonts, spacing, layout, alignment, color, motion, micro-interactions, UX copy, error states, edge cases, i18n, and reusable design systems or tokens. Also use for bland designs that need to become bolder or more delightful, loud designs that should become quieter, live browser iteration on UI elements, or ambitious visual effects that should feel technically extraordinary. Not for backend-only or non-UI tasks.",
-   "ai": true
-  },
-  {
-   "name": "open-gstack-browser",
-   "src": "gstack",
-   "group": "視覺與設計",
-   "say": "開一個內建 AI 側邊欄的 Chromium",
-   "when": "想邊看網頁邊叫 AI 動手",
-   "used": false,
-   "orig": "Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in.",
+   "orig": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
    "ai": true
   },
   {
@@ -1411,26 +1201,6 @@
    "ai": true
   },
   {
-   "name": "document-generate",
-   "src": "gstack",
-   "group": "寫東西給人看",
-   "say": "從零幫一個功能、模組或整個專案生文件",
-   "when": "專案完全沒有文件，要補一份",
-   "used": false,
-   "orig": "Generate missing documentation from scratch for a feature, module, or entire project. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "document-release",
-   "src": "gstack",
-   "group": "寫東西給人看",
-   "say": "出貨之後把文件同步更新",
-   "when": "剛 ship 完，文件還停在上一版",
-   "used": false,
-   "orig": "Release documentation audit. (gstack)",
-   "ai": true
-  },
-  {
    "name": "documentation-and-adrs",
    "src": "addyosmani",
    "group": "寫東西給人看",
@@ -1438,7 +1208,7 @@
    "when": "需要記錄架構決策（ADR）或某個設計選擇背後的理由；更動公開 API、上線功能；或需要記下未來工程師和 agent 會用到的脈絡時。",
    "used": false,
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/documentation-and-adrs/SKILL.md",
-   "orig": "Records decisions and documentation. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, or when you need to record context that future engineers and agents will need to understand the codebase.",
+   "orig": "Records decisions and documentation, and detects when documentation has drifted from the code it describes. Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, when docs may be stale or out of sync with the code they describe, when working out which module docs are still accurate, or when setting up a check so docs cannot silently go out of date again.",
    "en": false,
    "ai": true
   },
@@ -1973,16 +1743,6 @@
    "ai": true
   },
   {
-   "name": "browse",
-   "src": "gstack",
-   "group": "找資料與看影片",
-   "say": "快速的無頭瀏覽器，用來測網站、自己試用自己的站",
-   "when": "要 AI 實際打開頁面點來點去",
-   "used": false,
-   "orig": "Drive a real browser through Aside: open a page, read it, click through a flow, take screenshots, check console errors. (gstack)",
-   "ai": true
-  },
-  {
    "name": "find-skills",
    "src": "vercel-labs",
    "group": "找資料與看影片",
@@ -2013,26 +1773,6 @@
    "ai": true
   },
   {
-   "name": "retrieval-reflex",
-   "src": "garrytan",
-   "group": "找資料與看影片",
-   "say": "回答之前先去 gbrain 把相關的頁面翻出來，不要憑記憶答",
-   "when": "問到專案長期歷史或以前的決定",
-   "used": false,
-   "orig": "When/what to retrieve — open the brain page for a salient entity before answering from memory.",
-   "ai": true
-  },
-  {
-   "name": "scrape",
-   "src": "gstack",
-   "group": "找資料與看影片",
-   "say": "從一個網頁把資料抓下來",
-   "when": "要某個網站的內容變成結構化資料",
-   "used": false,
-   "orig": "Pull data from a web page through the Aside browser — your real, already signed-in sessions. (gstack)",
-   "ai": true
-  },
-  {
    "name": "video-perception",
    "src": "claude-video-vision",
    "group": "找資料與看影片",
@@ -2049,7 +1789,7 @@
    "say": "看一支影片（網址或本機檔）：下載、抽格、拿字幕，然後可以問它內容",
    "when": "有一支影片懶得看完，想直接問重點",
    "used": true,
-   "orig": "Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcript from captions (or Whisper API fallback), and hands the result to Claude so it can answer questions about what's in the video.",
+   "orig": "Watch a video (URL or local path). Downloads with yt-dlp, extracts auto-scaled frames with ffmpeg, pulls the transcript from captions (or local WhisperX / cloud Whisper fallback), and hands the result to the agent so it can answer questions about what's in the video. With a Gemini API key, Google's agentic video model watches the full video instead.",
    "ai": true
   },
   {
@@ -2091,7 +1831,7 @@
    "say": "把上次存的進度讀回來",
    "when": "新開一個 session，要接著上次做。",
    "used": true,
-   "orig": "Restore working context saved earlier by /context-save. (gstack)",
+   "orig": "Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack)",
    "ai": true
   },
   {
@@ -2101,7 +1841,7 @@
    "say": "把現在做到哪、還差什麼存起來",
    "when": "session 要結束、或 context 快滿了",
    "used": true,
-   "orig": "Save working context. (gstack)",
+   "orig": "Save working context. Use for: save progress, save state, save my work, context save. (gstack)",
    "ai": true
   },
   {
@@ -2131,37 +1871,7 @@
    "say": "管理這個專案踩過的坑與心得",
    "when": "踩到坑當下記一筆，下次不會再踩",
    "used": true,
-   "orig": "Manage project learnings.",
-   "ai": true
-  },
-  {
-   "name": "plan-tune",
-   "src": "gstack",
-   "group": "記憶、交接與學習",
-   "say": "學習你對「什麼問題該問、什麼別問」的偏好，之後少打斷你",
-   "when": "同一種確認被問到煩",
-   "used": false,
-   "orig": "Self-tuning question sensitivity + developer psychographic for gstack (v1: observational). (gstack)",
-   "ai": true
-  },
-  {
-   "name": "setup-gbrain",
-   "src": "gstack",
-   "group": "記憶、交接與學習",
-   "say": "幫電腦裝 gbrain：CLI、本機資料庫、MCP 註冊",
-   "when": "第一次要用語意搜尋之前",
-   "used": false,
-   "orig": "Set up gbrain for this coding agent: install the CLI, initialize a local PGLite or Supabase brain, register MCP, capture per-remote trust policy. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "sync-gbrain",
-   "src": "gstack",
-   "group": "記憶、交接與學習",
-   "say": "讓 gbrain 跟上這個 repo 目前的程式碼",
-   "when": "程式改很多之後，語意搜尋開始答不準",
-   "used": false,
-   "orig": "Keep gbrain current with this repo's code and refresh agent search guidance in CLAUDE.md. (gstack)",
+   "orig": "Manage project learnings. Use for: show learnings, learn my taste. (gstack)",
    "ai": true
   },
   {
@@ -2194,16 +1904,6 @@
    "when": "手上有影片檔，想知道裡面發生什麼",
    "used": false,
    "orig": "Analyse video content by extracting frames with ffmpeg and using AI vision to generate timestamped step-by-step summaries. Use when user provides a video file and wants to understand its visual content — screen recordings, tutorials, presentations, footage, or animations. Triggers on \"analyse this video\", \"what happens in this video\", \"summarise this recording\", or any request involving understanding video file contents.",
-   "ai": true
-  },
-  {
-   "name": "make-pdf",
-   "src": "gstack",
-   "group": "做檔案",
-   "say": "把 markdown 檔變成排版精美的 PDF",
-   "when": "寫好的筆記或報告要印出來或寄給人",
-   "used": false,
-   "orig": "Turn any markdown file into a publication-quality PDF. (gstack)",
    "ai": true
   },
   {
@@ -2265,7 +1965,7 @@
    "say": "什麼時候該把工作丟給 caveman 風格的子 agent（找程式碼／小修改／審 diff）",
    "when": "context 快滿了，想把雜活外包出去",
    "used": false,
-   "orig": "Decision guide for delegating to caveman-style subagents. Tells the main thread WHEN to spawn `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit), or `cavecrew-reviewer` (diff review) instead of doing the work inline or using vanilla `Explore`. Subagent output is caveman-compressed so the tool-result injected back into main context is ~60% smaller — main context lasts longer across long sessions. Trigger: \"delegate to subagent\", \"use cavecrew\", \"spawn investigator/builder/reviewer\", \"save context\", \"compressed agent output\".",
+   "orig": "When to delegate to `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit) or `cavecrew-reviewer` (diff review) instead of working inline or using `Explore`. Their output is compressed, so main context lasts longer.",
    "ai": true
   },
   {
@@ -2275,7 +1975,7 @@
    "say": "把回覆壓縮成「山頂洞人」講法，省 65% 輸出但技術內容不減。分 lite／full／ultra 三級",
    "when": "想省輸出字數時開著。關掉說「stop caveman」或「normal mode」。",
    "used": true,
-   "orig": "Ultra-compressed communication mode. Cuts output tokens 65% (measured) by speaking like caveman while keeping full technical accuracy. Supports intensity levels: lite, full (default), ultra, wenyan-lite, wenyan-full, wenyan-ultra. Use when user says \"caveman mode\", \"talk like caveman\", \"use caveman\", \"less tokens\", \"be brief\", or invokes /caveman. Also auto-triggers when token efficiency is requested.",
+   "orig": "Ultra-compressed communication mode that cuts output tokens while keeping technical accuracy. Levels: lite, full, ultra and the wenyan variants. Use for /caveman, \"caveman mode\", \"talk like caveman\", \"be brief\" or \"less tokens\".",
    "ai": true
   },
   {
@@ -2285,7 +1985,7 @@
    "say": "產壓縮過的 commit 訊息，Conventional Commits 格式",
    "when": "要寫 commit 但不想寫長篇",
    "used": false,
-   "orig": "Ultra-compressed commit message generator. Cuts noise from commit messages while preserving intent and reasoning. Conventional Commits format. Subject ≤50 chars, body only when \"why\" isn't obvious. Use when user says \"write a commit\", \"commit message\", \"generate commit\", \"/commit\", or invokes /caveman-commit. Auto-triggers when staging changes.",
+   "orig": "Write a Conventional Commits message compressed to intent only. Use for \"write a commit\", \"commit message\", /commit or /caveman-commit.",
    "ai": true
   },
   {
@@ -2295,7 +1995,7 @@
    "say": "把 CLAUDE.md、待辦這類長期記憶檔壓縮成 caveman 格式省輸入 token，原檔會另存備份",
    "when": "CLAUDE.md 長到每次都吃掉一堆 context",
    "used": false,
-   "orig": "Compress natural language memory files (CLAUDE.md, todos, preferences) into caveman format to save input tokens. Preserves all technical substance, code, URLs, and structure. Compressed version overwrites the original file. Human-readable backup saved as FILE.original.md. Trigger: /caveman-compress FILEPATH or \"compress memory file",
+   "orig": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Trigger: /caveman-compress.",
    "ai": true
   },
   {
@@ -2305,7 +2005,7 @@
    "say": "caveman 全部模式與指令的速查卡",
    "when": "忘記有哪些 caveman 指令",
    "used": true,
-   "orig": "Quick-reference card for all caveman modes, skills, and commands. One-shot display, not a persistent mode. Trigger: /caveman-help, \"caveman help\", \"what caveman commands\", \"how do I use caveman\".",
+   "orig": "Quick-reference card for caveman modes, skills and commands. Trigger: /caveman-help or \"caveman help\".",
    "ai": true
   },
   {
@@ -2315,7 +2015,7 @@
    "say": "一個問題一行的程式碼審查意見：位置、問題、修法",
    "when": "看 PR 意見看到眼花",
    "used": false,
-   "orig": "Ultra-compressed code review comments. Cuts noise from PR feedback while preserving the actionable signal. Each comment is one line: location, problem, fix. Use when user says \"review this PR\", \"code review\", \"review the diff\", \"/review\", or invokes /caveman-review. Auto-triggers when reviewing pull requests.",
+   "orig": "Compressed code review - one line per finding with location, problem and fix. Use for /caveman-review, \"review this PR\", or \"review the diff\".",
    "ai": true
   },
   {
@@ -2325,7 +2025,7 @@
    "say": "看這次 session 真實的 token 用量與省下多少",
    "when": "好奇 caveman 到底有沒有省到",
    "used": false,
-   "orig": "Show real token usage and estimated savings for the current session. Reads directly from the Claude Code session log — no AI estimation. Triggers on /caveman-stats. Output is injected by the mode-tracker hook; the model itself does not compute the numbers.",
+   "orig": "Show recorded output and cache-read token usage and mode attribution for the current Claude Code session, or locate the host's native usage report. Trigger: /caveman-stats.",
    "ai": true
   },
   {
@@ -2355,7 +2055,7 @@
    "say": "碰到會刪東西的指令先攔下來問你。",
    "when": "要跑不熟的腳本，怕它手滑。",
    "used": false,
-   "orig": "Safety guardrails for destructive commands. (gstack)",
+   "orig": "Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack)",
    "ai": true
   },
   {
@@ -2389,26 +2089,6 @@
    "ai": true
   },
   {
-   "name": "connect-chrome",
-   "src": "gstack",
-   "group": "安全與環境設定",
-   "say": "開一個 AI 控制得動的 Chromium，側邊欄擴充已經內建好。",
-   "when": "要讓 AI 自己點網頁、填表單、看畫面。",
-   "used": false,
-   "orig": "Launch GStack Browser — AI-controlled Chromium with the sidebar extension baked in.",
-   "ai": true
-  },
-  {
-   "name": "cso",
-   "src": "gstack",
-   "group": "安全與環境設定",
-   "say": "資安長模式：從「會不會被打」的角度重看一遍。",
-   "when": "東西要對外開放之前，想先被挑一次毛病。",
-   "used": false,
-   "orig": "Security audit: supported static findings; qualified profiles add reproduction and repair candidates. (gstack)",
-   "ai": true
-  },
-  {
    "name": "diagnosing-superpowers",
    "src": "obra",
    "group": "安全與環境設定",
@@ -2427,7 +2107,7 @@
    "say": "把這個 session 能改的檔案鎖在指定資料夾裡，別的地方碰不到。",
    "when": "叫 AI 動一個大專案，怕它跑去改別的資料夾。",
    "used": false,
-   "orig": "Restrict file edits to a specific directory for the session. (gstack)",
+   "orig": "Restrict file edits to a specific directory for the session. Use for: freeze edits to directory, lock editing scope. (gstack)",
    "ai": true
   },
   {
@@ -2447,27 +2127,7 @@
    "say": "把 gstack 更新到最新版",
    "when": "看到提示說有新版",
    "used": true,
-   "orig": "Upgrade gstack to the latest version.",
-   "ai": true
-  },
-  {
-   "name": "guard",
-   "src": "gstack",
-   "group": "安全與環境設定",
-   "say": "完整護欄：危險指令警告 ＋ 只准改指定資料夾，兩件事一起開。",
-   "when": "一次把兩道防線都打開，不想分兩個指令。",
-   "used": false,
-   "orig": "Full safety mode: destructive command warnings + directory-scoped edits. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "pair-agent",
-   "src": "gstack",
-   "group": "安全與環境設定",
-   "say": "把遠端的 AI agent 接上你自己的瀏覽器。",
-   "when": "雲端那邊的 agent 需要用到你這台的登入狀態。",
-   "used": false,
-   "orig": "Pair a remote AI agent with your browser. (gstack)",
+   "orig": "Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. (gstack)",
    "ai": true
   },
   {
@@ -2480,26 +2140,6 @@
    "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/security-and-hardening/SKILL.md",
    "orig": "Hardens code against vulnerabilities. Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten. Use when building any feature that accepts untrusted data, manages user sessions or session cookies, or interacts with third-party services. Use when auditing dependencies for known vulnerabilities, triaging package-manager audit findings, or assessing supply-chain risk in a new package. Use when personal data or privacy compliance (GDPR, CCPA) is involved.",
    "en": false,
-   "ai": true
-  },
-  {
-   "name": "setup-browser-cookies",
-   "src": "gstack",
-   "group": "安全與環境設定",
-   "say": "把你真的在用的瀏覽器 cookie 匯進無頭瀏覽器，讓它帶著你的登入狀態跑。",
-   "when": "要 AI 去看需要登入才進得去的頁面。",
-   "used": false,
-   "orig": "Import cookies from your real Chromium browser into the headless browse session. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "setup-deploy",
-   "src": "gstack",
-   "group": "安全與環境設定",
-   "say": "設定 /land-and-deploy 要部署到哪、怎麼部署。",
-   "when": "第一次要用自動部署之前，先把設定填好。",
-   "used": false,
-   "orig": "Configure deployment settings for /land-and-deploy.",
    "ai": true
   },
   {
@@ -2519,7 +2159,7 @@
    "say": "解掉 /freeze 設的那道界線，恢復成哪裡都能改。",
    "when": "鎖定的工作做完了，接下來要動別的地方。",
    "used": false,
-   "orig": "Clear the freeze boundary set by /freeze, allowing edits to all directories again. (gstack)",
+   "orig": "Clear the freeze boundary set by /freeze, allowing edits to all directories again. Use for: unfreeze edits, unlock all directories. (gstack)",
    "ai": true
   },
   {
@@ -2533,63 +2173,13 @@
    "ai": true
   },
   {
-   "name": "ios-clean",
-   "src": "gstack",
-   "group": "iOS 專用",
-   "say": "把除錯用的 DebugBridge 套件和所有 #if DEBUG 的接線從 app 裡拆乾淨。",
-   "when": "iOS app 要送審或出正式版之前。",
-   "used": false,
-   "orig": "Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "ios-design-review",
-   "src": "gstack",
-   "group": "iOS 專用",
-   "say": "在真的手機上看畫面，挑視覺上的問題。",
-   "when": "iOS app 做完了，想知道哪裡看起來不對。",
-   "used": false,
-   "orig": "Visual design audit for iOS apps on real hardware. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "ios-fix",
-   "src": "gstack",
-   "group": "iOS 專用",
-   "say": "自己找 iOS 的 bug 自己修，不用一步一步帶。",
-   "when": "有一個 iOS bug，想直接丟給它處理。",
-   "used": false,
-   "orig": "Autonomous iOS bug fixer. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "ios-qa",
-   "src": "gstack",
-   "group": "iOS 專用",
-   "say": "接真的手機測 SwiftUI app，實機跑不是模擬器。",
-   "when": "iOS app 要驗功能，而且模擬器測不出來。",
-   "used": false,
-   "orig": "Live-device iOS QA for SwiftUI apps. (gstack)",
-   "ai": true
-  },
-  {
-   "name": "ios-sync",
-   "src": "gstack",
-   "group": "iOS 專用",
-   "say": "把 iOS 的除錯橋接重新對齊最新的 gstack 樣板。",
-   "when": "gstack 更新過之後，iOS 那邊的接線要跟上。",
-   "used": false,
-   "orig": "Regenerate the iOS debug bridge against the latest upstream gstack templates. (gstack)",
-   "ai": true
-  },
-  {
    "name": "_gstack-command",
    "src": "gstack",
    "group": "自動觸發（不用自己叫）",
    "say": "gstack 的總機：你打任何一個 gstack 指令，它負責轉到對的那一支。",
    "when": "不用自己叫，打 /ship、/review 那些的時候它自己會動。",
    "used": false,
-   "orig": "Router for the gstack skill suite. (gstack)",
+   "orig": "Picks the right gstack skill: planning, review, QA, shipping, docs, security or design. Use for: gstack, which gstack skill, route this with gstack. (gstack)",
    "ai": true
   },
   {
@@ -2623,6 +2213,18 @@
    "orig": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
    "en": false,
    "ai": true
+  },
+  {
+   "name": "accessibility-engineering",
+   "src": "addyosmani",
+   "group": "其他",
+   "say": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before…",
+   "when": "",
+   "used": false,
+   "url": "https://github.com/addyosmani/agent-skills/blob/main/skills/accessibility-engineering/SKILL.md",
+   "orig": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
+   "en": true,
+   "ai": false
   }
  ]
 }
