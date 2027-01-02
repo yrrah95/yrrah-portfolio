@@ -5,6 +5,7 @@ import fs from 'node:fs';
 import crypto from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { pickDaily, taipeiDate } from './tools/daily-pick.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > -1 ? process.argv[i + 1] : d; };
@@ -338,12 +339,23 @@ if (skillData) {
   const rail = '<aside class="rail"><section><h2>類別</h2>' + railBtn('data-ty', 'skill', 'Skill', sk.length) + railBtn('data-ty', 'plugin', 'Plugin', pluginPacks.length) + '</section>'
     + '<section class="fsec"><h2>功能</h2>' + railBtn('data-g', '', '全部', sk.length) + groups.map((g) => railBtn('data-g', g, g, gc[g])).join('') + '</section></aside>';
   const gsel = '<select id="gsel" class="gsel" aria-label="功能分類"><option value="">功能：全部（' + sk.length + '）</option>' + groups.map((g) => '<option value="' + esc(g) + '">' + esc(g) + '（' + gc[g] + '）</option>').join('') + '</select>';
+  // 每日推薦：有中文說明、已分功能、有安裝次數，且排名在前 100 的 skill 才進候選；挑不出來就不顯示（不影響建置）
+  const pickDate = taipeiDate();
+  // 2027-01-01 使用者裁決：只從安裝數多的挑。sk 已依安裝次數由高到低排好，取前 100 個符合條件的
+  const pick = pickDaily(sk.filter((s) => !s.en && s.group !== UNSORTED && s.inst > 0).slice(0, 100), pickDate);
+  const pickHtml = pick
+    ? '<section class="dpick" aria-labelledby="dph-t"><div class="dph"><h2 id="dph-t">每日推薦</h2><time datetime="' + pickDate + '">' + pickDate + '</time></div>'
+      + '<a class="dpl" href="' + esc(pick.src) + '/' + esc(pick.name) + '/"><span class="dpn"><code>' + esc(pick.name) + '</code></span><span class="dpd">' + esc(pick.say) + '</span>'
+      + '<span class="dpm"><span>' + esc(pick.group) + '</span><span>' + esc(srcPack[pick.src].name) + '</span><span><b>★</b> ' + wan(srcPack[pick.src].stars) + '</span><span>安裝 ' + fmtN(pick.inst) + '</span></span></a></section>\n'
+    : '';
+  console.log('每日推薦（' + pickDate + '）：' + (pick ? pick.src + '/' + pick.name : '無候選'));
   const skillPage = page({
     title: 'Skill｜Claude Code Everyday',
     desc: sk.length + ' 個 Claude Code skill 與 ' + pluginPacks.length + ' 個 plugin。',
     depth: '../',
     active: 'skill',
     body: '<header class="top home"><h1 id="ph">Skill 目錄</h1><p class="lead">只收熱門專案：1 萬星以上、近一年有更新。</p></header>\n'
+      + pickHtml
       + '<div class="cw">' + rail + '<main class="cmain" id="main"><div class="pkt"><input id="q" type="search" aria-label="搜尋 Skill 與 Plugin" placeholder="搜尋，例如 review、設計、gstack" autocomplete="off">' + gsel + '</div>\n'
       + '<div class="stat" id="stat" aria-live="polite" hidden></div>\n'
       + '<div id="sv"><div class="chead" aria-hidden="true"><span>Skill</span><span>說明</span><span>安裝次數</span></div><div class="crows" id="sl"></div><nav class="pager" id="pg" aria-label="分頁" hidden></nav></div>\n'

@@ -44,9 +44,25 @@ if (fs.existsSync(catFile)) {
     added++;
   }
 }
+// 2027-01-01 使用者裁決：上過網站的 skill 全部留著，工作站移除了也要留；自製的不放上去
+// 做法：讀上一份公開版，這次沒產生出來的舊項目原樣補回；若它現在在工作站清單裡被標成自製就不補
+const outFile = path.join(here, 'data', 'skills.json');
+let kept = 0;
+if (fs.existsSync(outFile)) {
+  try {
+    const prev = JSON.parse(fs.readFileSync(outFile, 'utf8')).skills || [];
+    const have = new Set(out.map((x) => x.src + '/' + x.name));
+    const own = new Set(src.skills.filter((s) => s.來源 === '自製').map((s) => s.name));
+    for (const p of prev) {
+      const k = p.src + '/' + p.name;
+      if (have.has(k) || own.has(p.name)) continue;
+      out.push(p); have.add(k); kept++;
+    }
+  } catch { /* 上一份讀不回來就不補，不影響本次輸出 */ }
+}
 // 中文說明一律是 AI 產生（工作站清單用 AI 翻原文、目錄用 AI 翻公開說明）；還沒有中文的 en=true，先放原文
 out.forEach((x) => { x.ai = !x.en; });
 const rank = (g) => (GROUPS.includes(g) ? GROUPS.indexOf(g) : 99);
 out.sort((a, b) => rank(a.group) - rank(b.group) || a.name.localeCompare(b.name));
 fs.writeFileSync(path.join(here, 'data', 'skills.json'), JSON.stringify({ scanned: src.掃描日, groups: [...GROUPS, '其他'], skills: out }, null, 1) + '\n');
-console.log(`輸出 ${out.length} 個（其中目錄收進 ${added} 個；略過：自製 ${skipped.自製}、無說明 ${skipped.無說明}），來源掃描日 ${src.掃描日}`);
+console.log(`輸出 ${out.length} 個（其中目錄收進 ${added} 個、工作站已移除但沿用上次的 ${kept} 個；略過：自製 ${skipped.自製}、無說明 ${skipped.無說明}），來源掃描日 ${src.掃描日}`);
